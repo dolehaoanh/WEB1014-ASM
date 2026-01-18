@@ -1,0 +1,68 @@
+/* 
+BẢNG MÀU::
+#0070D1 Xanh dương PS5 - nút bấm, link
+#003791 - màu hover của nút bấm, link
+#003791 Xanh dương đậm - hover nút bấm, link
+#F5F5F5 Xám nhạt - nền bảng, khối phụ
+#1F1F1F Xám đậm
+#5F5F5F Xám cho footer, disclaimer
+#000000 Chữ đen trên nền trắng, thanh điều hướng, footer
+#FFFFFF Chữ trắng trên nền đen, nền chính
+*/
+
+body{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+    /* Xoa khoang trang mac dinh cua trinh duyet */
+    margin: 0;
+    padding: 0;
+
+    /* Giúp chữ hiển thị sắc nét hơn trên màn hình Mac/iOS */
+  -webkit-font-smoothing: antialiased;
+}
+
+.button {
+background-color: #0070D1;
+color: #fff;
+border-radius: 20px;
+font-weight: bold;
+padding: 10px 24px;
+}
+
+.button:hover {
+    background-color: #003791;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto; /* Canh giua trang, 0 la tren duoi, auto la trai phai */
+    /* padding: 0 20px; 0 la tren duoi, 20px la trai phai */
+}
+
+.footer-text{
+    color: #5F5F5F;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+
+.header{
+    background-color: #000000;
+    
+}
+
+.img-logo{
+    width: 22%;
+}
+
+.section-dark{
+    background-color: #1F1F1F;
+    color: #FFFFFF;
+    padding: 40px;
+}
+
+.section-grey{
+    background-color: #F5F5F5;
+    color: #000000;
+    padding: 40px;
+}
