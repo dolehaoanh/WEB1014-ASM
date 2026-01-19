@@ -66,3 +66,9 @@ padding: 10px 24px;
     color: #000000;
     padding: 40px;
 }
+
+.menu {
+  height: 50px;
+  border: 1px solid;
+  background-color: #003791;
+}
