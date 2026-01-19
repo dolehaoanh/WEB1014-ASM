@@ -76,4 +76,10 @@ padding: 10px 24px;
 .menu ul li{
     float:left;
     list-style: none;
+    padding: 0 20px;
+}
+
+.menu ul li a{
+  color: white;
+  text-decoration: none;
 }
