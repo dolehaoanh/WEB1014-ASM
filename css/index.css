@@ -55,6 +55,12 @@ padding: 10px 24px;
     width: 22%;
 }
 
+.menu {
+    height: 50px;
+    border: 1px solid;
+    background-color: #003791;
+}
+
 .section-dark{
     background-color: #1F1F1F;
     color: #FFFFFF;
