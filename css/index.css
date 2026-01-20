@@ -179,11 +179,12 @@ body {
   border: 1px solid #eeeeee;
   text-align: center;
   margin: 5px 3px;
+  /* font-size: 16px; */
 }
 
 .product-name {
   font-weight: bold;
-  font-size: 0.99em;
+  font-size: 0.99em; /* Tính theo font size của class .product-items vì đó là cha của class .product-name */
   padding: 5px 0;
 }
 
