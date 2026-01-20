@@ -70,6 +70,7 @@ body {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
+  cursor:pointer;
 }
 .menu {
   height: 50px;
@@ -134,6 +135,7 @@ body {
 .img-banner {
   width: 100%;
   height: auto;
+  cursor: pointer;
 }
 
 .category {
