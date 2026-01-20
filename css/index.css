@@ -114,7 +114,7 @@ body {
 .menu ul li a {
   color: #fff;
   text-decoration: none;
-  font-weight:500;
+  font-weight: 500;
   /* line-height: 50px; Chieu cao match voi menu */
   /* display: flex; */
   /* align-items: center; Canh text giua doc */
@@ -124,7 +124,7 @@ body {
   color: #fff;
   text-decoration: underline;
 
-    cursor: pointer; /* Doi sprite cua chuot khi hover vao nut */
+  cursor: pointer; /* Doi sprite cua chuot khi hover vao nut */
 
   /* text-shadow: 1px 0px 0 white; */
   /* font-weight: bold; */
@@ -142,7 +142,7 @@ body {
   font-size: 24px;
   padding: 10px 0;
   background-color: #0070d1;
-  color:#eeeeee
+  color: #eeeeee;
   /* color:#0070d1 */
   /* color:#003791 */
 }
@@ -251,15 +251,11 @@ body {
   line-height: 25px;
   margin: 0 20px 10px;
   font-size: 12.9px;
-
-  /* Tạo BFC để văn bản không bị trôi xuống dưới ảnh (2 cột riêng biệt) */
-  /* BFC có nghĩa là Block Formatting Context */
-  overflow: auto;
 }
 
 .footer {
   /* height: 70px; */
-  
+
   /* line-height bang chinh height cua footer de can doc vao giua */
   /* line-height: 70px; */
 
