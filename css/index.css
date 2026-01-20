@@ -21,6 +21,7 @@ body {
   /* Xoa khoang trang mac dinh cua trinh duyet */
   margin: 0;
   padding: 0;
+  background-color: #eeeeee;
 
   /* Giúp chữ hiển thị sắc nét hơn trên màn hình Mac/iOS */
   -webkit-font-smoothing: antialiased;
@@ -39,7 +40,7 @@ body {
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 900px;
   margin: 0 auto;
   /* Canh giua trang, 0 la tren duoi, auto la trai phai */
   /* padding: 0 20px; 0 la tren duoi, 20px la trai phai */
@@ -54,6 +55,7 @@ body {
 
 .header {
   background-color: #fff;
+  position: relative; /* Cần để đặt vị trí của các thành phần con 1 cách tuyệt đối */
 }
 
 .img-logo {
@@ -63,6 +65,15 @@ body {
   padding: 20px 25px;
 }
 
+.img-social-media {
+  width: 96px;
+
+  /* Cần cả 4 dòng dưới đây để căn phải logo và vào giữa theo chiều dọc của header */
+  right: 25px; /* Trùng padding của logo */
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
 .menu {
   height: 50px;
   border: 1px solid;
@@ -117,4 +128,9 @@ body {
   /* text-shadow: 1px 0px 0 white; */
   /* font-weight: bold; */
   /* font-variant-numeric: tabular-nums; */
+}
+
+.img-banner {
+  width: 100%;
+  height: auto;
 }
