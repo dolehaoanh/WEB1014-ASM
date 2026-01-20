@@ -57,7 +57,9 @@ body {
 }
 
 .img-logo {
-  width: 22%;
+  /* Chieu rong logo mac dinh la co dinh (250px) */
+  width: 250px;
+  max-width: 100%; /* Khi man hinh nho hon 250px thi logo se co kich thuoc nho hon */
   padding: 20px 25px;
 }
 
@@ -102,7 +104,7 @@ body {
 }
 
 .menu ul li a {
-  color: white;
+  color: #fff;
   text-decoration: none;
   /* line-height: 50px; Chieu cao match voi menu */
   /* display: flex; */
@@ -110,9 +112,9 @@ body {
 }
 
 .menu ul li a:hover {
-  color: white;
+  color: #fff;
   text-decoration: underline;
-  text-shadow: 1px 0px 0 white;
+  /* text-shadow: 1px 0px 0 white; */
   /* font-weight: bold; */
   /* font-variant-numeric: tabular-nums; */
 }
