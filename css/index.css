@@ -147,10 +147,11 @@ body {
   /* margin: 0px 0px; */
 }
 
-.content{
+/* .content{ */
     /* padding: 0px 0px; */
     /* margin: 0px 0px; */
-}
+/* } */
+
 .category {
   font-weight: bold;
   text-align: center;
@@ -182,6 +183,7 @@ body {
 
 .product-name {
   font-weight: bold;
+  font-size: 0.99em;
   padding: 5px 0;
 }
 
@@ -266,7 +268,7 @@ body {
   text-align: justify; /* Căn đều 2 bên lề văn bản */
   line-height: 25px;
   margin: 0 20px 10px;
-  font-size: 12.9px;
+  font-size: 14px;
 }
 
 .footer {
