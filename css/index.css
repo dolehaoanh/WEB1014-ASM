@@ -41,7 +41,9 @@ body {
 
 .container {
   max-width: 900px;
+  /* width: 100%; */
   margin: 0 auto;
+  background-color: #fff;
   /* Canh giua trang, 0 la tren duoi, auto la trai phai */
   /* padding: 0 20px; 0 la tren duoi, 20px la trai phai */
 }
@@ -133,4 +135,135 @@ body {
 .img-banner {
   width: 100%;
   height: auto;
+}
+
+.category {
+  font-weight: bold;
+  text-align: center;
+  font-size: 24px;
+  padding: 10px 0;
+  /* color:#0070d1 */
+  /* color:#003791 */
+}
+
+/* .banner{
+  margin-top: 10px;
+} */
+
+.product {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-gap: 3px;
+}
+
+.product-items {
+  border: 1px solid #eeeeee;
+  text-align: center;
+  margin: 5px 3px;
+}
+
+.product-name {
+  font-weight: bold;
+  padding: 5px 0;
+}
+
+.product-name a {
+  text-decoration: none;
+  color: #003791;
+}
+
+.product-name a:hover {
+  text-decoration: underline;
+}
+
+.product-items img:hover {
+  box-shadow: 0px 0px 5px #0070d1;
+}
+
+.product-img {
+  width: 66%;
+  height: auto;
+  padding: 10px 0;
+}
+
+.product-price {
+  font-weight: bold;
+  color: #0070d1;
+}
+
+.order-button {
+  background-color: #003791;
+  border-radius: 3px;
+
+  border-style: none;
+
+  margin: 5px 0;
+
+  height: 25px;
+  padding: 0 10px;
+}
+
+.order-button:hover {
+  background-color: #0070d1;
+  cursor: pointer; /* Doi sprite cua chuot khi hover vao nut */
+}
+
+.order-button a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.order-button a:hover {
+  text-decoration: underline;
+}
+
+.title {
+  font-weight: bold;
+  padding: 10px;
+}
+
+.title a {
+  color: #003791;
+  text-decoration: none;
+}
+
+.title a:hover {
+  text-decoration: underline;
+}
+
+.img-news {
+  width: 300px;
+  margin: 0px 10px;
+  float: left;
+}
+
+.news {
+  overflow: auto;
+  border: 1px solid #eeeeee;
+}
+
+.intro {
+  text-align: justify; /* Căn đều 2 bên lề văn bản */
+  line-height: 25px;
+  margin: 0 20px 10px;
+
+  /* Tạo BFC để văn bản không bị trôi xuống dưới ảnh (2 cột riêng biệt) */
+  /* BFC có nghĩa là Block Formatting Context */
+  overflow: auto;
+}
+
+.footer {
+  /* height: 70px; */
+  
+  /* line-height bang chinh height cua footer de can doc vao giua */
+  /* line-height: 70px; */
+
+  background-color: #003791;
+  color: #fff;
+  text-align: left;
+  font-size: 11px;
+  padding: 10px 20px;
+  /* margin-top: 10px; */
 }
