@@ -43,16 +43,10 @@ body {
   max-width: 900px;
   /* width: 100%; */
   margin: 0 auto;
+  /* padding: 6px; */
   background-color: #fff;
   /* Canh giua trang, 0 la tren duoi, auto la trai phai */
   /* padding: 0 20px; 0 la tren duoi, 20px la trai phai */
-}
-
-.footer-text {
-  color: #5f5f5f;
-  font-size: 12px;
-  line-height: 1.5;
-  margin-top: 20px;
 }
 
 .header {
@@ -65,6 +59,7 @@ body {
   width: 250px;
   max-width: 100%; /* Khi man hinh nho hon 250px thi logo se co kich thuoc nho hon */
   padding: 20px 25px;
+  cursor: pointer; /* Doi sprite cua chuot khi hover vao nut */
 }
 
 .img-social-media {
@@ -119,6 +114,7 @@ body {
 .menu ul li a {
   color: #fff;
   text-decoration: none;
+  font-weight:500;
   /* line-height: 50px; Chieu cao match voi menu */
   /* display: flex; */
   /* align-items: center; Canh text giua doc */
@@ -127,6 +123,9 @@ body {
 .menu ul li a:hover {
   color: #fff;
   text-decoration: underline;
+
+    cursor: pointer; /* Doi sprite cua chuot khi hover vao nut */
+
   /* text-shadow: 1px 0px 0 white; */
   /* font-weight: bold; */
   /* font-variant-numeric: tabular-nums; */
@@ -142,6 +141,8 @@ body {
   text-align: center;
   font-size: 24px;
   padding: 10px 0;
+  background-color: #0070d1;
+  color:#eeeeee
   /* color:#0070d1 */
   /* color:#003791 */
 }
@@ -154,6 +155,7 @@ body {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   grid-gap: 3px;
+  padding: 3px 6px;
 }
 
 .product-items {
@@ -248,6 +250,7 @@ body {
   text-align: justify; /* Căn đều 2 bên lề văn bản */
   line-height: 25px;
   margin: 0 20px 10px;
+  font-size: 12.9px;
 
   /* Tạo BFC để văn bản không bị trôi xuống dưới ảnh (2 cột riêng biệt) */
   /* BFC có nghĩa là Block Formatting Context */
@@ -266,4 +269,11 @@ body {
   font-size: 11px;
   padding: 10px 20px;
   /* margin-top: 10px; */
+}
+
+.img-footer {
+  /* Chieu rong logo mac dinh la co dinh (250px) */
+  width: 111px;
+  max-width: 100%; /* Khi man hinh nho hon 250px thi logo se co kich thuoc nho hon */
+  margin: 10px 0;
 }
