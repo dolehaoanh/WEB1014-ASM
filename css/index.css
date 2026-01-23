@@ -313,13 +313,8 @@ body {
   margin: 10px 0;
 }
 
-/* Khoang cach giua o input va nut tim kiem */
-.form-search {
-  margin-right: 15px;
-  /* Tuy chinh khoang cach o dong tren */
-}
-
-/* Day form tim kiem sang ben phai menu */
+/* CLASS CHA CUA CA form-search va btn-search */ 
+/* Duoi day la cach Đẩy form tìm kiếm sang bên phải menu */
 .khothenhi {
   margin-left: auto;
   /* Day phan tu sang phai, giai thich: vi co display: flex; cho nen dong nay se yeu cau "Cho nhieu nhat luong khoang trang co the vao phia ben trai cua phan tu nay, boi vay dong nay lam cho cac phan tu trong class nay bi day sang phai het muc co the  */
@@ -328,4 +323,59 @@ body {
   align-items: center;
   /* Can giua doc cho 2 phan tu thuoc class nay (search box va Search button), neu ko co dong nay ma 1 phan tu hoi cao hon phan tu khac, thi se hien thi khong deu (1 cai dich len top, 1 cai dich xuong bottom */
   padding-right: 15px;
+}
+
+/* Khoang cach giua o input va nut tim kiem */
+.form-search {
+  margin-right: 15px;
+  /* Tuy chinh khoang cach o dong tren */
+}
+
+.btn-search {
+  /* background-color: #000; */
+  /* color: #fff; */
+  /* border-style: none; */
+  /* height: 25px; */
+  padding: 2px 5px;
+}
+
+.forms {
+  float: left;
+  width: 400px;
+  margin-left: 5px;
+}
+
+sup{
+  color: #c1080f;
+}
+
+.forms input {
+  width: 300px;
+  height: 30px;
+  border: 1px solid #0070d1;
+  border-radius: 6px;
+}
+
+.forms .input-submit, .forms .input-reset {
+  margin-top: 10px;
+  background-color: #0070d1;
+  border-style: none;
+  color: #fff;
+  width: 66px;
+}
+
+textarea {
+  width: 300px;
+  height: 100px;
+  border: 1px solid #0070d1;
+  border-radius: 6px;
+}
+
+.map {
+  margin-top: 22px;
+}
+
+.address {
+    color:#003791;
+    margin: 100px 0px 50px 0px; 
 }
