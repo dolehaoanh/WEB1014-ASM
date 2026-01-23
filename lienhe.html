@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ</title>
+    <link rel="stylesheet" href="css/index.css?v=2">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <techtoys-header></techtoys-header>
+
+
+        <div class="contents">
+            <div class="category">LIÊN HỆ</div>
+            <div class="form">
+                <label for="name">Họ và tên: <sup>*</sup></label><br>
+                <input type="text" name="" id="name" required placeholder="Nhập họ tên quý khách hàng"><br>
+                <label for="address">Địa chỉ: <sup>*</sup></label><br>
+                <input type="text" name="" id="address" required placeholder="Nhập địa chỉ quý khách hàng"><br>
+                <label for="telephone">Số điện thoại: <sup>*</sup></label><br>
+                <input type="tel" name="" id="telephone" required placeholder="Nhập số điện thoại quý khách hàng"><br>
+                <label for="email">Email: <sup>*</sup></label><br>
+                <input type="email" name="" id="email" required placeholder="Nhập email quý khách hàng"><br>
+                <label for="message">Nội dung:</label><br>
+                <textarea name="" id="message" required placeholder="Nhập lời nhắn của quý khách hàng"></textarea>
+
+                <input type="submit" value="Gửi đi" class="submit-button">
+                <input type="button" value="Nhập lại" class="reset-button">
+            </div>
+        </div>
+
+
+        <!-- FOOTER -->
+
+        <techtoys-footer></techtoys-footer>
+
+
+    </div>
+
+    <!-- LINK DEN js/main.js -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

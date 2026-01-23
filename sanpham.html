@@ -1,118 +1,83 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sản phẩm TechToys VN</title>
-    <link rel="stylesheet" href="css/index.css?v=2" />
-  </head>
-  <body>
-    <div class="container">
-      <div class="header">
-        <a href="index.html">
-          <img
-            src="img/logo-black.png"
-            alt="TechToys VN Logo"
-            class="img-logo"
-          />
-        </a>
-        <img
-          src="img/social-media.png"
-          alt="icon mang xa hoi"
-          class="img-social-media"
-        />
-      </div>
-      <div class="menu">
-        <ul>
-          <li><a href="index.html">Trang chủ</a></li>
-          <li><a href="">Giới thiệu</a></li>
-          <li><a href="sanpham.html">Sản phẩm</a></li>
-          <li><a href="">Tin tức</a></li>
-          <li><a href="">Liên hệ</a></li>
-        </ul>
-      </div>
-      <!-- <div class="banner">
-        <img
-          src="img/banner-3-with-2-layers.png"
-          alt="anh banner 1"
-          class="img-banner"
-        />
-      </div> -->
-      <div class="contents">
-        <!-- <div class="category">SẢN PHẨM</div> -->
 
-        <div class="product">
-          <div class="product-items">
-            <div class="product-name">
-              <a href="#">Tai nghe Pulse Elite Wireless</a>
-            </div>
-            <a href="#"
-              ><img src="/img/product-4.png" alt="" class="product-img"
-            /></a>
-            <div class="product-price">2.890.000 VND</div>
-            <button class="order-button"><a href="#">Đặt hàng</a></button>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sản phẩm TechToys VN</title>
+  <link rel="stylesheet" href="css/index.css?v=2" />
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- HEADER -->
+    <techtoys-header></techtoys-header>
+
+    <div class="contents">
+      <div class="category">SẢN PHẨM</div>
+
+      <div class="product">
+        <div class="product-items">
+          <div class="product-name">
+            <a href="#">Tai nghe Pulse Elite Wireless</a>
           </div>
-          <div class="product-items">
-            <div class="product-name">
-              <a href="#">Tay cầm DualSense Edge</a>
-            </div>
-            <a href="#"
-              ><img src="/img/product-5.png" alt="" class="product-img"
-            /></a>
-            <div class="product-price">3.890.000 VND</div>
-            <button class="order-button"><a href="#">Đặt hàng</a></button>
+          <a href="#"><img src="/img/product-4.png" alt="" class="product-img" /></a>
+          <div class="product-price">2.890.000 VND</div>
+          <button class="order-button"><a href="#">Đặt hàng</a></button>
+        </div>
+        <div class="product-items">
+          <div class="product-name">
+            <a href="#">Tay cầm DualSense Edge</a>
           </div>
-          <div class="product-items">
-            <div class="product-name">
-              <a href="#">Máy chơi game PlayStation 5</a>
-            </div>
-            <a href="#"
-              ><img src="/img/product-6.png" alt="" class="product-img"
-            /></a>
-            <div class="product-price">10.390.000 VND</div>
-            <button class="order-button"><a href="#">Đặt hàng</a></button>
+          <a href="#"><img src="/img/product-5.png" alt="" class="product-img" /></a>
+          <div class="product-price">3.890.000 VND</div>
+          <button class="order-button"><a href="#">Đặt hàng</a></button>
+        </div>
+        <div class="product-items">
+          <div class="product-name">
+            <a href="#">Máy chơi game PlayStation 5</a>
           </div>
-          <div class="product-items">
-            <div class="product-name">
-              <a href="#">Tai nghe không dây Pulse 3D</a>
-            </div>
-            <a href="#"
-              ><img src="/img/product-3.png" alt="" class="product-img"
-            /></a>
-            <div class="product-price">1.859.000 VND</div>
-            <button class="order-button"><a href="#">Đặt hàng</a></button>
+          <a href="#"><img src="/img/product-6.png" alt="" class="product-img" /></a>
+          <div class="product-price">10.390.000 VND</div>
+          <button class="order-button"><a href="#">Đặt hàng</a></button>
+        </div>
+        <div class="product-items">
+          <div class="product-name">
+            <a href="#">Tai nghe không dây Pulse 3D</a>
           </div>
-          <div class="product-items">
-            <div class="product-name">
-              <a href="#">Bộ điều khiển PlayStation Access</a>
-            </div>
-            <a href="#"
-              ><img src="/img/product-2.png" alt="" class="product-img"
-            /></a>
-            <div class="product-price">2.690.000 VND</div>
-            <button class="order-button"><a href="#">Đặt hàng</a></button>
+          <a href="#"><img src="/img/product-3.png" alt="" class="product-img" /></a>
+          <div class="product-price">1.859.000 VND</div>
+          <button class="order-button"><a href="#">Đặt hàng</a></button>
+        </div>
+        <div class="product-items">
+          <div class="product-name">
+            <a href="#">Bộ điều khiển PlayStation Access</a>
           </div>
-          <div class="product-items">
-            <div class="product-name">
-              <a href="#">Sạc đôi DualSense chính hãng</a>
-            </div>
-            <a href="#"
-              ><img src="/img/product-1.png" alt="" class="product-img"
-            /></a>
-            <div class="product-price">590.000 VND</div>
-            <button class="order-button"><a href="#">Đặt hàng</a></button>
+          <a href="#"><img src="/img/product-2.png" alt="" class="product-img" /></a>
+          <div class="product-price">2.690.000 VND</div>
+          <button class="order-button"><a href="#">Đặt hàng</a></button>
+        </div>
+        <div class="product-items">
+          <div class="product-name">
+            <a href="#">Sạc đôi DualSense chính hãng</a>
           </div>
+          <a href="#"><img src="/img/product-1.png" alt="" class="product-img" /></a>
+          <div class="product-price">590.000 VND</div>
+          <button class="order-button"><a href="#">Đặt hàng</a></button>
         </div>
       </div>
-      <div class="footer">
-        <img src="img/logo.png" alt="" class="img-footer" />
-        <p>© 2026 PH63193 - Tuan Do Hao Anh (Le Quoc Tuan)</p>
-        <p>
-          All content, games titles, trade names and/or trade dress, trademarks,
-          artwork and associated imagery are trademarks and/or copyright
-          material of their respective owners. <br />All rights reserved.
-        </p>
-      </div>
     </div>
-  </body>
+
+    <!-- FOOTER -->
+
+    <techtoys-footer></techtoys-footer>
+
+  </div>
+
+  <!-- LINK DEN js/main.js -->
+  <script src="js/main.js"></script>
+
+</body>
+
 </html>

@@ -11,24 +11,14 @@
 
 <body>
   <div class="container">
-    <div class="header">
-      <a href="index.html">
-        <img src="img/logo-black.png" alt="TechToys VN Logo" class="img-logo" />
-      </a>
-      <img src="img/social-media.png" alt="icon mang xa hoi" class="img-social-media" />
-    </div>
-    <div class="menu">
-      <ul>
-        <li><a href="index.html">Trang chủ</a></li>
-        <li><a href="">Giới thiệu</a></li>
-        <li><a href="sanpham.html">Sản phẩm</a></li>
-        <li><a href="">Tin tức</a></li>
-        <li><a href="">Liên hệ</a></li>
-      </ul>
-    </div>
+
+    <!-- HEADER -->
+    <techtoys-header></techtoys-header>
+
     <div class="banner">
       <img src="img/banner-3-with-2-layers.png" alt="anh banner 1" class="img-banner" />
     </div>
+
     <div class="content">
       <div class="category">KHUYẾN MÃI HOT</div>
       <div class="product">
@@ -165,16 +155,19 @@
         </p>
       </div>
     </div>
-    <div class="footer">
-      <img src="img/logo.png" alt="" class="img-footer" />
-      <p>© 2026 PH63193 - Tuan Do Hao Anh (Le Quoc Tuan)</p>
-      <p>
-        All content, games titles, trade names and/or trade dress, trademarks,
-        artwork and associated imagery are trademarks and/or copyright
-        material of their respective owners. <br />All rights reserved.
-      </p>
-    </div>
+
+
+    <!-- FOOTER -->
+
+    <techtoys-footer></techtoys-footer>
+
+
+
   </div>
+
+  <!-- LINK DEN js/main.js -->
+  <script src="js/main.js"></script>
+
 </body>
 
 </html>
