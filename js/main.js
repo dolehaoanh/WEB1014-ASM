@@ -18,16 +18,14 @@ class TechToysHeader extends HTMLElement {
                 <li><a href="sanpham.html">Sản phẩm</a></li>
                 <li><a href="tintuc.html">Tin tức</a></li>
                 <li><a href="lienhe.html">Liên hệ</a></li>
+            </ul>
 
-<!-- Search box va nut tim kiem -->
-
+            <!-- Search box va nut tim kiem -->
             <form class="khothenhi" action="">
                 <!-- THUOC TINH 'placeholder' -->
                 <input class="form-search" type="text" name="" id="" placeholder="Nhập nội dung cần tìm...">
                 <input class="btn-search" type="submit" value="Tìm kiếm">
             </form>
-
-            </ul>
         </div>
         `;
 
@@ -35,7 +33,8 @@ class TechToysHeader extends HTMLElement {
     this.highlightActiveLink();
   }
 
-highlightActiveLink() {
+  // Hàm để highlight link của trang hiện tại trong menu:
+highlightActiveLink() { 
         // 1. Lấy tên file của trang hiện tại (ví dụ: "sanpham.html")
         // Logic: Lấy toàn bộ đường dẫn URL, cắt ra bằng dấu "/", và lấy phần tử cuối cùng
         let currentPage = window.location.pathname.split("/").pop();
@@ -59,12 +58,12 @@ highlightActiveLink() {
 
             // 3. So sánh: Nếu trang hiện tại trùng khớp với link trong menu
             if (cleanCurrent === cleanLink) {
-                // Thêm class "active-page" vào thẻ a (để bạn có thể style thêm trong CSS)
+                // Thêm class "active-page" vào thẻ a (để có thể style thêm trong CSS)
                 link.classList.add('active-page');
                 
                 // Thêm style trực tiếp (inline styles) để đảm bảo hiệu ứng hiện ra ngay lập tức (dự phòng trường hợp CSS chưa nhận)
-                link.style.fontWeight = "bold";  // In đậm
-                link.style.color = "#007bff";    // Đổi màu xanh
+                link.style.fontWeight = "bold";
+                link.style.color = "#007bff";
             }
         });
     }

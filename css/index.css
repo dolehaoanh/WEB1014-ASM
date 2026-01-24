@@ -27,6 +27,11 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+techtoys-header,
+techtoys-footer {
+  display: block;
+}
+
 .button {
   background-color: #0070d1;
   color: #fff;
@@ -78,7 +83,7 @@ body {
 }
 
 .menu {
-  height: 50px;
+  height: 40px;
   border: 1px solid;
   background-color: #003791;
   /* Su dung Flexbox de canh giua doc */
@@ -92,36 +97,45 @@ body {
     float hay line-height, giúp code gọn gàng và dễ bảo trì hơn. */
   display: flex;
 
-  /* align-items: center; Canh giua doc */
+  /* align-items: center; Canh giua doc trang thai enable */
+  align-items: center;
 }
 
 .menu ul {
   margin: 0;
 
   /* Xoa khoang trong mac dinh khoang 40px ben trai cua <ul> */
-  padding: 0;
+  padding: 0px 0px 0px 15px;
 
   /* Su dung Flexbox de canh giua ngang */
   display: flex;
-  width: 100%;
+  /* width: 100%; Xoa width 100% de ul chi chiem khoang trong vua du cua noi dung */
+  justify-content: flex-start;
+  /* Căn trái toàn bộ menu */
 }
 
 .menu ul li {
   /* float: left; */
   list-style: none;
-  padding: 0 20px;
+  padding: 0 10px;
+  /* Giảm khoảng cách giữa các mục menu (cũ: 20px) */
   /* border: #000000 1px solid; */
+  white-space: nowrap; /* Ngăn chữ bị xuống dòng khi màn hình nhỏ */
+  height: 40px; /* Chiều cao cố định bằng với menu */
+  display: flex; /* Dùng flexbox để căn giữa chữ theo chiều dọc */
+  align-items: center;
 }
 
 .menu ul li:hover {
   background-color: #0070d1;
-  line-height: 50px;
+  /* line-height: 40px; Xóa dòng này vì đã dùng flexbox align-items: center ở trên */
 }
 
 .menu ul li a {
   color: #fff;
   text-decoration: none;
   font-weight: 500;
+  font-size: 12px;
   /* line-height: 50px; Chieu cao match voi menu */
   /* display: flex; */
   /* align-items: center; Canh text giua doc */
@@ -167,7 +181,7 @@ body {
 .category {
   font-weight: bold;
   text-align: center;
-  font-size: 24px;
+  font-size: 16px;
   padding: 10px 0;
   background-color: #0070d1;
   color: #eeeeee;
@@ -192,22 +206,30 @@ body {
   text-align: center;
   margin: 5px 3px;
   /* font-size: 16px; */
-  display: flex;   /* Chuyển thẻ chứa thẻ sản phẩm thành dạng flex container */
-  flex-direction: column;   /* Sắp xếp các phần tử con (tên, ảnh, giá, nút) theo chiều dọc */
-  justify-content: space-between;   /* Đẩy các phần tử ra xa nhau, giúp nút bấm luôn nằm dưới cùng */
+  display: flex;
+  /* Chuyển thẻ chứa thẻ sản phẩm thành dạng flex container */
+  flex-direction: column;
+  /* Sắp xếp các phần tử con (tên, ảnh, giá, nút) theo chiều dọc */
+  justify-content: space-between;
+  /* Đẩy các phần tử ra xa nhau, giúp nút bấm luôn nằm dưới cùng */
 
 }
 
 .product-name {
   font-weight: bold;
-  font-size: 0.99em;   /* Tính theo font size của class .product-items vì đó là cha của class .product-name */
+  font-size: 12px;
+  /* Tính theo font size của class .product-items vì đó là cha của class .product-name */
   padding: 5px 0;
-  min-height: 50px;   /* Đặt chiều cao tối thiểu tương đương 2 dòng text --> tên ngắn hay dài đều chiếm không gian bằng nhau, tránh xô lệch ảnh bên dưới */
+  min-height: 50px;
+  /* Đặt chiều cao tối thiểu tương đương 2 dòng text --> tên ngắn hay dài đều chiếm không gian bằng nhau, tránh xô lệch ảnh bên dưới */
 
 
-  display: flex;   /* Sử dụng Flexbox để căn chỉnh nội dung chữ bên trong */
-  flex-direction: column;   /* Sắp xếp theo chiều dọc */
-  justify-content: center;   /* Căn giữa nội dung chữ theo chiều dọc trong khoảng không gian 50px */
+  display: flex;
+  /* Sử dụng Flexbox để căn chỉnh nội dung chữ bên trong */
+  flex-direction: column;
+  /* Sắp xếp theo chiều dọc */
+  justify-content: center;
+  /* Căn giữa nội dung chữ theo chiều dọc trong khoảng không gian 50px */
 }
 
 .product-name a {
@@ -232,12 +254,12 @@ body {
 .product-price {
   font-weight: bold;
   color: #0070d1;
+  font-size: 12px;
 }
 
 .order-button {
   background-color: #003791;
   border-radius: 3px;
-
   border-style: none;
 
   margin: 5px auto 15px auto;
@@ -256,7 +278,7 @@ body {
 .order-button a {
   text-decoration: none;
   color: #fff;
-  font-size: 14px;
+  font-size: 12px;
   font-weight: bold;
 }
 
@@ -267,6 +289,7 @@ body {
 .title {
   font-weight: bold;
   padding: 10px;
+  font-size: 14px;
 }
 
 .title a {
@@ -298,7 +321,7 @@ body {
   /* Căn đều 2 bên lề văn bản */
   line-height: 25px;
   margin: 0 20px 10px;
-  font-size: 14px;
+  font-size: 12px;
 }
 
 .footer {
@@ -327,25 +350,22 @@ body {
 /* Duoi day la cach Đẩy form tìm kiếm sang bên phải menu */
 .khothenhi {
   margin-left: auto;
+  margin-right: 0; /* Ghi đè margin: auto toàn cục để tránh căn giữa, buộc form dính sát lề phải */
   /* Day phan tu sang phai, giai thich: vi co display: flex; cho nen dong nay se yeu cau "Cho nhieu nhat luong khoang trang co the vao phia ben trai cua phan tu nay, boi vay dong nay lam cho cac phan tu trong class nay bi day sang phai het muc co the  */
   display: flex;
   /* Can chinh cac phan tu con (input/button), giai thich: mac dinh cac input tag co dan 'inline-block', dong nay bien form thanh 'flex container' - mot dang container mini, lam cho cac phan tu nam tren 1 row theo chieu ngang va co the dung cac 'Flexbox alignment tools' cho chung */
   align-items: center;
   /* Can giua doc cho 2 phan tu thuoc class nay (search box va Search button), neu ko co dong nay ma 1 phan tu hoi cao hon phan tu khac, thi se hien thi khong deu (1 cai dich len top, 1 cai dich xuong bottom */
-  padding-right: 15px;
+  padding-right: 25px;
 }
 
 /* Khoang cach giua o input va nut tim kiem */
 .form-search {
-  margin-right: 15px;
-  /* Tuy chinh khoang cach o dong tren */
+  margin-right: 5px;
+  /* Tao khoang cach nho giua o input va nut tim kiem */
 }
 
 .btn-search {
-  /* background-color: #000; */
-  /* color: #fff; */
-  /* border-style: none; */
-  /* height: 25px; */
   padding: 2px 5px;
 }
 
