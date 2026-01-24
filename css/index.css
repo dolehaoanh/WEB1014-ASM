@@ -23,7 +23,9 @@ body {
   /* Màu nền dự phòng nếu ảnh không tải được */
   background-color: #eeeeee;
   /* Dùng linear-gradient để tạo lớp phủ màu xám mờ đè lên ảnh (làm dịu) */
-  background-image: linear-gradient(rgba(238, 238, 238, 0.9), rgba(238, 238, 238, 0.9)), url('../img/bg-pattern2.png');
+  background-image:
+    linear-gradient(rgba(238, 238, 238, 0.9), rgba(238, 238, 238, 0.9)),
+    url("../img/bg-pattern2.png");
   /* Lặp lại ảnh theo cả chiều ngang và dọc */
   background-repeat: repeat;
   /* (Tùy chọn) Giữ nền cố định khi cuộn trang */
@@ -36,6 +38,15 @@ body {
 techtoys-header,
 techtoys-footer {
   display: block;
+}
+
+techtoys-header {
+  position: sticky; /* giữ header cố định ở đầu trang khi cuộn xuống */
+  top: 0; /* Dính vào vị trí trên cùng (0px từ đỉnh màn hình) */
+  z-index: 999; /* Độ ưu tiên hiển thị cao để header luôn nằm trên các phần tử khác */
+  background-color: #fff; /* Màu nền trắng để nội dung bên dưới không lộ qua header khi cuộn */
+  width: 100%; /* Chiếm toàn bộ chiều rộng màn hình */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Bóng đổ nhẹ bên dưới header tạo hiệu ứng nổi và phân tách với nội dung */
 }
 
 .button {
@@ -221,7 +232,6 @@ techtoys-footer {
   /* Sắp xếp các phần tử con (tên, ảnh, giá, nút) theo chiều dọc */
   justify-content: space-between;
   /* Đẩy các phần tử ra xa nhau, giúp nút bấm luôn nằm dưới cùng */
-
 }
 
 .product-name {
@@ -231,7 +241,6 @@ techtoys-footer {
   padding: 5px 0;
   min-height: 50px;
   /* Đặt chiều cao tối thiểu tương đương 2 dòng text --> tên ngắn hay dài đều chiếm không gian bằng nhau, tránh xô lệch ảnh bên dưới */
-
 
   display: flex;
   /* Sử dụng Flexbox để căn chỉnh nội dung chữ bên trong */
