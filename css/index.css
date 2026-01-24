@@ -24,7 +24,7 @@ body {
   /* Màu nền dự phòng nếu ảnh không tải được */
   background-color: #eeeeee;
   /* Dùng linear-gradient để tạo lớp phủ màu xám mờ đè lên ảnh (làm dịu) */
-  background-image: linear-gradient(rgba(238, 238, 238, 0.9), rgba(238, 238, 238, 0.9)), url('../img/bg-pattern.png');
+  background-image: linear-gradient(rgba(238, 238, 238, 0.9), rgba(238, 238, 238, 0.9)), url('../img/bg-pattern2.png');
   /* Lặp lại ảnh theo cả chiều ngang và dọc */
   background-repeat: repeat;
   /* (Tùy chọn) Giữ nền cố định khi cuộn trang */
