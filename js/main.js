@@ -3,7 +3,7 @@
 class TechToysHeader extends HTMLElement {
   connectedCallback() {
     // Thu them /* html */ vao de Prettier format code html ben trong, nhung hien tai khong thanh cong
-    this.innerHTML = /* html */ `
+    this.innerHTML = /*html*/ `
         <div class="header">
             <a href="index.html">
                 <img src="img/logo-black.png" alt="TechToys VN Logo" class="img-logo" />
@@ -35,23 +35,39 @@ class TechToysHeader extends HTMLElement {
     this.highlightActiveLink();
   }
 
-  highlightActiveLink() {
-    // Lấy tên file hiện tại, ví dụ "sanpham.html"
-    const currentPath = window.location.pathname.split("/").pop();
-    const links = this.querySelectorAll(".menu ul li a");
+highlightActiveLink() {
+        // 1. Lấy tên file của trang hiện tại (ví dụ: "sanpham.html")
+        // Logic: Lấy toàn bộ đường dẫn URL, cắt ra bằng dấu "/", và lấy phần tử cuối cùng
+        let currentPage = window.location.pathname.split("/").pop();
 
-    links.forEach((link) => {
-      // Kiểm tra href của link có tương ứng với tên file hiện tại ko
-      if (link.getAttribute("href") === currentPath) {
-        // Thêm class để điều chỉnh style trong CSS, nếu cần
-        link.classList.add("active-page");
+        // XỬ LÝ LỖI TRANG CHỦ (HOME): 
+        // Nếu kết quả trả về là rỗng (khi người dùng vào trang gốc kiểu "lequoctuan.com/"), 
+        // thì hệ thống sẽ tự động hiểu đó là file "index.html"
+        if (currentPage === "") {
+            currentPage = "index.html";
+        }
 
-        // Không nhất thiết: thiết lập  style đặc trưng trong JS luôn (immediate feedback)
-        link.style.fontWeight = "bold";
-        link.style.color = "#007bff"; // (sửa màu sau)
-      }
-    });
-  }
+        const links = this.querySelectorAll('.menu ul li a');
+        
+        links.forEach(link => {
+            const linkHref = link.getAttribute('href');
+            
+            // 2. Chuẩn hóa dữ liệu ở cả 2 phía để tránh lỗi "Clean URL" (URL không đuôi)
+            // (Xóa bỏ đuôi ".html" ở cả tên file hiện tại và link trong menu để so sánh chính xác: "sanpham" == "sanpham")
+            const cleanCurrent = currentPage.replace('.html', '');
+            const cleanLink = linkHref.replace('.html', '');
+
+            // 3. So sánh: Nếu trang hiện tại trùng khớp với link trong menu
+            if (cleanCurrent === cleanLink) {
+                // Thêm class "active-page" vào thẻ a (để bạn có thể style thêm trong CSS)
+                link.classList.add('active-page');
+                
+                // Thêm style trực tiếp (inline styles) để đảm bảo hiệu ứng hiện ra ngay lập tức (dự phòng trường hợp CSS chưa nhận)
+                link.style.fontWeight = "bold";  // In đậm
+                link.style.color = "#007bff";    // Đổi màu xanh
+            }
+        });
+    }
 }
 
 class TechToysFooter extends HTMLElement {
