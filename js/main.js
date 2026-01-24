@@ -21,7 +21,7 @@ class TechToysHeader extends HTMLElement {
             </ul>
 
             <!-- Search box va nut tim kiem -->
-            <form class="khothenhi" action="">
+            <form class="search-container" action="">
                 <!-- THUOC TINH 'placeholder' -->
                 <input class="form-search" type="text" name="" id="" placeholder="Nhập nội dung cần tìm...">
                 <input class="btn-search" type="submit" value="Tìm kiếm">

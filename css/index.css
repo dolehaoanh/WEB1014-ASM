@@ -12,14 +12,13 @@ BẢNG MÀU::
 * {
   box-sizing: border-box;
   /* Giúp tính toán kích thước phần tử dễ dàng hơn */
-  margin: auto;
+  margin: 0;
 }
 
 body {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 
   /* Xoa khoang trang mac dinh cua trinh duyet */
-  margin: 0;
   padding: 0;
   /* Màu nền dự phòng nếu ảnh không tải được */
   background-color: #eeeeee;
@@ -90,7 +89,8 @@ techtoys-footer {
 }
 
 .menu {
-  height: 40px;
+  min-height: 40px;
+  /* Thay vì height cố định, dùng min-height để menu có thể mở rộng khi search box xuống dòng */
   border: 1px solid;
   background-color: #003791;
   /* Su dung Flexbox de canh giua doc */
@@ -103,14 +103,14 @@ techtoys-footer {
     Điều này rất hữu ích để tạo các bố cục linh hoạt mà không cần dùng
     float hay line-height, giúp code gọn gàng và dễ bảo trì hơn. */
   display: flex;
+  flex-wrap: wrap;
+  /* Cho phép các phần tử con xuống dòng khi không đủ chỗ */
 
   /* align-items: center; Canh giua doc trang thai enable */
   align-items: center;
 }
 
 .menu ul {
-  margin: 0;
-
   /* Xoa khoang trong mac dinh khoang 40px ben trai cua <ul> */
   padding: 0px 0px 0px 15px;
 
@@ -174,7 +174,6 @@ techtoys-footer {
   cursor: pointer;
   display: block;
   /* Loai bo khoang trang mac dinh (inline spaceing) duoi anh */
-  margin: 0;
   /* padding: 0px 0px; */
   /* margin: 0px 0px; */
 }
@@ -358,16 +357,19 @@ techtoys-footer {
 
 /* CLASS CHA CUA CA form-search va btn-search */
 /* Duoi day la cach Đẩy form tìm kiếm sang bên phải menu */
-.khothenhi {
+.search-container {
   margin-left: auto;
-  margin-right: 0;
-  /* Ghi đè margin: auto toàn cục để tránh căn giữa, buộc form dính sát lề phải */
-  /* Day phan tu sang phai, giai thich: vi co display: flex; cho nen dong nay se yeu cau "Cho nhieu nhat luong khoang trang co the vao phia ben trai cua phan tu nay, boi vay dong nay lam cho cac phan tu trong class nay bi day sang phai het muc co the  */
+  /* Đẩy form sang phải khi đủ chỗ trên cùng 1 dòng */
   display: flex;
-  /* Can chinh cac phan tu con (input/button), giai thich: mac dinh cac input tag co dan 'inline-block', dong nay bien form thanh 'flex container' - mot dang container mini, lam cho cac phan tu nam tren 1 row theo chieu ngang va co the dung cac 'Flexbox alignment tools' cho chung */
+  /* Biến form thành flex container để căn chỉnh input/button */
   align-items: center;
-  /* Can giua doc cho 2 phan tu thuoc class nay (search box va Search button), neu ko co dong nay ma 1 phan tu hoi cao hon phan tu khac, thi se hien thi khong deu (1 cai dich len top, 1 cai dich xuong bottom */
-  padding-right: 25px;
+  /* Căn giữa dọc cho search box và Search button */
+  padding: 5px 25px 5px 15px;
+  /* Khoảng cách đồng đều: trên phải dưới trái */
+  min-height: 30px;
+  /* Đảm bảo chiều cao tối thiểu đồng đều */
+  flex-shrink: 0;
+  /* Không cho phép search container bị co lại */
 }
 
 /* Khoang cach giua o input va nut tim kiem */
@@ -377,7 +379,12 @@ techtoys-footer {
 }
 
 .btn-search {
-  padding: 2px 5px;
+  padding: 3px 5px;
+  background-color: #0070d1;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
 }
 
 .forms {
