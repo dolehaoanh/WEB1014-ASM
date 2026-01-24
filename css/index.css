@@ -21,7 +21,14 @@ body {
   /* Xoa khoang trang mac dinh cua trinh duyet */
   margin: 0;
   padding: 0;
+  /* Màu nền dự phòng nếu ảnh không tải được */
   background-color: #eeeeee;
+  /* Dùng linear-gradient để tạo lớp phủ màu xám mờ đè lên ảnh (làm dịu) */
+  background-image: linear-gradient(rgba(238, 238, 238, 0.9), rgba(238, 238, 238, 0.9)), url('../img/bg-pattern.png');
+  /* Lặp lại ảnh theo cả chiều ngang và dọc */
+  background-repeat: repeat;
+  /* (Tùy chọn) Giữ nền cố định khi cuộn trang */
+  background-attachment: fixed;
 
   /* Giúp chữ hiển thị sắc nét hơn trên màn hình Mac/iOS */
   -webkit-font-smoothing: antialiased;
@@ -120,9 +127,12 @@ techtoys-footer {
   padding: 0 10px;
   /* Giảm khoảng cách giữa các mục menu (cũ: 20px) */
   /* border: #000000 1px solid; */
-  white-space: nowrap; /* Ngăn chữ bị xuống dòng khi màn hình nhỏ */
-  height: 40px; /* Chiều cao cố định bằng với menu */
-  display: flex; /* Dùng flexbox để căn giữa chữ theo chiều dọc */
+  white-space: nowrap;
+  /* Ngăn chữ bị xuống dòng khi màn hình nhỏ */
+  height: 40px;
+  /* Chiều cao cố định bằng với menu */
+  display: flex;
+  /* Dùng flexbox để căn giữa chữ theo chiều dọc */
   align-items: center;
 }
 
@@ -350,7 +360,8 @@ techtoys-footer {
 /* Duoi day la cach Đẩy form tìm kiếm sang bên phải menu */
 .khothenhi {
   margin-left: auto;
-  margin-right: 0; /* Ghi đè margin: auto toàn cục để tránh căn giữa, buộc form dính sát lề phải */
+  margin-right: 0;
+  /* Ghi đè margin: auto toàn cục để tránh căn giữa, buộc form dính sát lề phải */
   /* Day phan tu sang phai, giai thich: vi co display: flex; cho nen dong nay se yeu cau "Cho nhieu nhat luong khoang trang co the vao phia ben trai cua phan tu nay, boi vay dong nay lam cho cac phan tu trong class nay bi day sang phai het muc co the  */
   display: flex;
   /* Can chinh cac phan tu con (input/button), giai thich: mac dinh cac input tag co dan 'inline-block', dong nay bien form thanh 'flex container' - mot dang container mini, lam cho cac phan tu nam tren 1 row theo chieu ngang va co the dung cac 'Flexbox alignment tools' cho chung */
