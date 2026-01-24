@@ -342,7 +342,8 @@ body {
 .forms {
   float: left;
   width: 400px;
-  margin-left: 5px;
+  margin: 15px 0px 10px 25px;
+  font-size: 11px;
 }
 
 sup{
@@ -350,7 +351,7 @@ sup{
 }
 
 .forms input {
-  width: 300px;
+  width: 330px;
   height: 30px;
   border: 1px solid #0070d1;
   border-radius: 6px;
@@ -365,7 +366,7 @@ sup{
 }
 
 textarea {
-  width: 300px;
+  width: 330px;
   height: 100px;
   border: 1px solid #0070d1;
   border-radius: 6px;
@@ -377,5 +378,7 @@ textarea {
 
 .address {
     color:#003791;
-    margin: 100px 0px 50px 0px; 
+    margin: 50px 0px 25px 25px;
+    line-height: 15px;
+    font-size: 11px;
 }
