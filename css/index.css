@@ -49,6 +49,87 @@ techtoys-header {
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Bóng đổ nhẹ bên dưới header tạo hiệu ứng nổi và phân tách với nội dung */
 }
 
+/* -------Footer -- ---------------------------------*/
+techtoys-footer {
+  background: #003791;
+  border-top: 1px solid #ddd;
+  padding: 48px 24px;
+}
+
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+}
+
+.footer-brand p {
+  color: #fff;
+  font-size: 14px;
+  margin-top: 16px;
+  line-height: 1.7;
+}
+
+.footer-logo {
+  max-width: 120px;
+  height: auto;
+  margin-bottom: 16px;
+}
+
+.footer-logo-link {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.footer-column h4 {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding-left: 0; /* remove default UL indent */
+  margin-left: 0;  /* ensure no extra left spacing */
+}
+
+.footer-column li {
+  margin-bottom: 12px;
+}
+
+.footer-column a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+  color: #007bff;
+}
+
+.footer-bottom {
+  max-width: 1280px;
+  margin: 40px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  color: #fff;
+  font-size: 14px;
+}
+.footer-bottom p {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  line-height: 1.6;
+}
+
+/* ---------------------------------------------------------- */
+
 .button {
   background-color: #0070d1;
   color: #fff;

@@ -72,13 +72,47 @@ highlightActiveLink() {
 class TechToysFooter extends HTMLElement {
   connectedCallback() {
     this.innerHTML = /* html */ `
-        <div class="footer">
-            <img src="img/logo.png" alt="" class="img-footer" />
-            <p>© 2026 PH63193 - Tuan Do Hao Anh (Le Quoc Tuan)</p>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo-link">
+                    <img src="img/logo.png" alt="TechToys VN Logo" class="footer-logo" />
+                </a>
+                <p>TechToys VN - Nhà phân phối chính hãng các sản phẩm PlayStation và phụ kiện gaming tại Việt Nam. Cam kết sản phẩm chính hãng, giá tốt nhất.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Sản phẩm</h4>
+                <ul>
+                    <li><a href="#">PlayStation 5</a></li>
+                    <li><a href="#">Tay cầm</a></li>
+                    <li><a href="#">Tai nghe</a></li>
+                    <li><a href="#">Phụ kiện</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Hỗ trợ</h4>
+                <ul>
+                    <li><a href="#">Hướng dẫn mua hàng</a></li>
+                    <li><a href="#">Chính sách bảo hành</a></li>
+                    <li><a href="#">Đổi trả hàng</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Liên hệ</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Zalo</a></li>
+                    <li><a href="#">Email</a></li>
+                    <li><a href="#">Hotline</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
             <p>
-                All content, games titles, trade names and/or trade dress, trademarks,
-                artwork and associated imagery are trademarks and/or copyright
-                material of their respective owners. <br />All rights reserved.
+                Instructor: Ms. Lê Thị Hàng (hanglt73) at FPT Polytechnic Hanoi<br />
+                Design by Tuấn Đỗ Haò Anh (Lê Quốc Tuấn) <br>
+                PH63193 - WEB1014 - GA21101 - SP26<br />
+                &copy; 2026 TechToys VN. Noooooooo..... rights reserved!
             </p>
         </div>
         `;

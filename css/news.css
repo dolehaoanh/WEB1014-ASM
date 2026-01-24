@@ -1,0 +1,156 @@
+/* 
+    news.css - Định dạng riêng cho trang Tin Tức
+    Tái sử dụng từ index.css: .title, .intro, .category, .container
+    Ghi đè: .news, .img-news để sửa lỗi layout
+*/
+
+/* Ghi đè .news để dùng flexbox thay vì float (giữ text không chảy xuống dưới ảnh) */
+.news {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid #eeeeee;
+    padding: 10px;
+    gap: 0;
+}
+
+/* Ghi đè .img-news để có kích thước cố định và căn chỉnh với tiêu đề */
+.img-news {
+    width: 300px;
+    min-width: 300px;
+    height: 200px;
+    object-fit: cover;
+    margin: 0 10px 0 0;
+    float: none;
+}
+
+/* Container cho nội dung text bên phải ảnh */
+.news-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-content .title {
+    padding: 0 10px 10px 0;
+}
+
+.news-content .intro {
+    margin: 0;
+    padding-right: 10px;
+}
+
+/* Phần tin nóng nhất */
+.hot-news {
+    position: relative;
+    margin-bottom: 20px;
+    background-color: #f5f5f5;
+    overflow: hidden;
+}
+
+.hot-news-label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #c1080f;
+    color: #fff;
+    padding: 5px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    z-index: 1;
+}
+
+.hot-news-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.hot-news-content {
+    padding: 15px 20px 20px;
+}
+
+.hot-news-content .title {
+    font-size: 18px;
+    padding: 0 0 10px 0;
+}
+
+.hot-news-content .intro {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* Danh mục tin tức */
+.news-categories {
+    display: flex;
+    gap: 10px;
+    padding: 15px 20px;
+    background-color: #f5f5f5;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.news-cat {
+    padding: 6px 16px;
+    background-color: #fff;
+    color: #003791;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    border: 1px solid #ddd;
+}
+
+.news-cat:hover,
+.news-cat.active {
+    background-color: #0070D1;
+    color: #fff;
+    border-color: #0070D1;
+}
+
+/* Phân trang */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    padding: 20px 0;
+}
+
+.pagination a {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #f5f5f5;
+    color: #003791;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    border: 1px solid #ddd;
+}
+
+.pagination a:hover,
+.pagination a.active {
+    background-color: #0070D1;
+    color: #fff;
+    border-color: #0070D1;
+}
+
+/* Responsive - Màn hình nhỏ */
+@media (max-width: 600px) {
+    .news {
+        flex-direction: column;
+    }
+    
+    .img-news {
+        width: 100%;
+        min-width: 100%;
+        height: 180px;
+        margin: 0 0 10px 0;
+    }
+    
+    .hot-news-img {
+        height: 200px;
+    }
+    
+    .news-categories {
+        justify-content: center;
+    }
+}
