@@ -10,21 +10,27 @@ BẢNG MÀU:
 */
 
 * {
-  box-sizing: border-box; /* Giúp tính toán kích thước phần tử dễ dàng hơn */
+  box-sizing: border-box;
+  /* Giúp tính toán kích thước phần tử dễ dàng hơn */
   margin: 0;
 }
 
 body {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  padding: 0; /* Xóa khoảng trắng mặc định của trình duyệt */
-  background-color: #eee; /* Màu nền dự phòng nếu ảnh không tải được */
+  padding: 0;
+  /* Xóa khoảng trắng mặc định của trình duyệt */
+  background-color: #eee;
+  /* Màu nền dự phòng nếu ảnh không tải được */
   /* Dùng linear-gradient để tạo lớp phủ màu xám mờ đè lên ảnh (làm dịu) */
   background-image:
     linear-gradient(rgba(238, 238, 238, 0.9), rgba(238, 238, 238, 0.9)),
     url("../img/bg-pattern2.png");
-  background-repeat: repeat; /* Lặp lại ảnh theo cả chiều ngang và dọc */
-  background-attachment: fixed; /* Giữ nền cố định khi cuộn trang */
-  -webkit-font-smoothing: antialiased; /* Giúp chữ hiển thị sắc nét hơn trên màn hình Mac/iOS */
+  background-repeat: repeat;
+  /* Lặp lại ảnh theo cả chiều ngang và dọc */
+  background-attachment: fixed;
+  /* Giữ nền cố định khi cuộn trang */
+  -webkit-font-smoothing: antialiased;
+  /* Giúp chữ hiển thị sắc nét hơn trên màn hình Mac/iOS */
 }
 
 techtoys-header,
@@ -36,12 +42,18 @@ techtoys-header {
   /* Ngoài cách này còn cách position:fixed với top: 0; và left: 0; */
   /* (xem video 158. Position Fixed trên Udemy WEB1014 & 159 Position Sticky */
   /* (https://fpl.udemy.com/course/in-depth-html-css-course-build-responsive-websites/learn/lecture/13720618#overview) */
-  position: sticky; /* Giữ header cố định ở đầu trang khi cuộn xuống */
-  top: 0; /* Dính vào vị trí trên cùng (0px từ đỉnh màn hình) */
-  z-index: 999; /* Độ ưu tiên hiển thị cao để header luôn nằm trên các phần tử khác */
-  background-color: #fff; /* Màu nền trắng để nội dung bên dưới không lộ qua header khi cuộn */
-  width: 100%; /* Chiếm toàn bộ chiều rộng màn hình */
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Bóng đổ nhẹ bên dưới header tạo hiệu ứng nổi và phân tách với nội dung */
+  position: sticky;
+  /* Giữ header cố định ở đầu trang khi cuộn xuống */
+  top: 0;
+  /* Dính vào vị trí trên cùng (0px từ đỉnh màn hình) */
+  z-index: 999;
+  /* Độ ưu tiên hiển thị cao để header luôn nằm trên các phần tử khác */
+  background-color: #fff;
+  /* Màu nền trắng để nội dung bên dưới không lộ qua header khi cuộn */
+  width: 100%;
+  /* Chiếm toàn bộ chiều rộng màn hình */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  /* Bóng đổ nhẹ bên dưới header tạo hiệu ứng nổi và phân tách với nội dung */
 }
 
 /* ------- FOOTER ------- */
@@ -89,7 +101,8 @@ techtoys-footer {
 
 .footer-column ul {
   list-style: none;
-  padding-left: 0; /* Xóa thụt lề mặc định của UL */
+  padding-left: 0;
+  /* Xóa thụt lề mặc định của UL */
   margin-left: 0;
 }
 
@@ -141,27 +154,33 @@ techtoys-footer {
 /* ------- CONTAINER CHÍNH ------- */
 .container {
   max-width: 900px;
-  margin: 0 auto; /* Canh giữa trang, 0 là trên dưới, auto là trái phải */
+  margin: 0 auto;
+  /* Canh giữa trang, 0 là trên dưới, auto là trái phải */
   background-color: #fff;
 }
 
 /* ------- HEADER ------- */
 .header {
   background-color: #fff;
-  position: relative; /* Cần để đặt vị trí của các thành phần con một cách tuyệt đối */
+  position: relative;
+  /* Cần để đặt vị trí của các thành phần con một cách tuyệt đối */
 }
 
 .img-logo {
-  width: 250px; /* Chiều rộng logo mặc định là cố định */
-  max-width: 100%; /* Khi màn hình nhỏ hơn 250px thì logo sẽ có kích thước nhỏ hơn */
+  width: 250px;
+  /* Chiều rộng logo mặc định là cố định */
+  max-width: 100%;
+  /* Khi màn hình nhỏ hơn 250px thì logo sẽ có kích thước nhỏ hơn */
   padding: 20px 25px;
-  cursor: pointer; /* Đổi sprite của chuột khi hover vào nút */
+  cursor: pointer;
+  /* Đổi sprite của chuột khi hover vào nút */
 }
 
 .img-social-media {
   width: 96px;
   /* Cần cả 4 dòng dưới đây để căn phải logo và vào giữa theo chiều dọc của header */
-  right: 25px; /* Trùng padding của logo */
+  right: 25px;
+  /* Trùng padding của logo */
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -170,30 +189,38 @@ techtoys-footer {
 
 /* ------- MENU ĐIỀU HƯỚNG ------- */
 .menu {
-  min-height: 40px; /* Thay vì height cố định, dùng min-height để menu có thể mở rộng khi search box xuống dòng */
+  min-height: 40px;
+  /* Thay vì height cố định, dùng min-height để menu có thể mở rộng khi search box xuống dòng */
   border: 1px solid;
   background-color: #003791;
   /* display: flex; là cách sắp xếp các phần tử con bên trong container theo hàng hoặc cột.
      Dễ dàng căn chỉnh theo chiều ngang (justify-content) và chiều dọc (align-items).
      Rất hữu ích để tạo bố cục linh hoạt mà không cần dùng float hay line-height. */
   display: flex;
-  flex-wrap: wrap; /* Cho phép các phần tử con xuống dòng khi không đủ chỗ */
-  align-items: center; /* Căn giữa dọc */
+  flex-wrap: wrap;
+  /* Cho phép các phần tử con xuống dòng khi không đủ chỗ */
+  align-items: center;
+  /* Căn giữa dọc */
 }
 
 .menu ul {
-  padding: 0 0 0 15px; /* Xóa khoảng trong mặc định khoảng 40px bên trái của <ul> */
+  padding: 0;
+  /* Xóa khoảng trong mặc định khoảng 40px bên trái của <ul> */
   display: flex;
-  justify-content: flex-start; /* Căn trái toàn bộ menu */
+  justify-content: flex-start;
+  /* Căn trái toàn bộ menu */
 }
 
 .menu ul li {
   list-style: none;
   padding: 0 10px;
-  white-space: nowrap; /* Ngăn chữ bị xuống dòng khi màn hình nhỏ */
-  height: 40px; /* Chiều cao cố định bằng với menu */
+  white-space: nowrap;
+  /* Ngăn chữ bị xuống dòng khi màn hình nhỏ */
+  height: 40px;
+  /* Chiều cao cố định bằng với menu */
   display: flex;
-  align-items: center; /* Dùng flexbox để căn giữa chữ theo chiều dọc */
+  align-items: center;
+  /* Dùng flexbox để căn giữa chữ theo chiều dọc */
 }
 
 .menu ul li:hover {
@@ -211,7 +238,8 @@ techtoys-footer {
 .menu ul li a:hover {
   color: #fff;
   text-decoration: underline;
-  cursor: pointer; /* Đổi sprite của chuột khi hover vào nút */
+  cursor: pointer;
+  /* Đổi sprite của chuột khi hover vào nút */
 }
 
 /* ------- BANNER ------- */
@@ -219,7 +247,8 @@ techtoys-footer {
   width: 100%;
   height: auto;
   cursor: pointer;
-  display: block; /* Loại bỏ khoảng trắng mặc định (inline spacing) dưới ảnh */
+  display: block;
+  /* Loại bỏ khoảng trắng mặc định (inline spacing) dưới ảnh */
 }
 
 /* ------- DANH MỤC ------- */
@@ -357,7 +386,8 @@ techtoys-footer {
 }
 
 .intro {
-  text-align: justify; /* Căn đều 2 bên lề văn bản */
+  text-align: justify;
+  /* Căn đều 2 bên lề văn bản */
   line-height: 25px;
   margin: 0 20px 20px;
   padding-bottom: 10px;
@@ -374,24 +404,33 @@ techtoys-footer {
 }
 
 .img-footer {
-  width: 111px; /* Chiều rộng logo mặc định là cố định */
-  max-width: 100%; /* Khi màn hình nhỏ hơn thì logo sẽ có kích thước nhỏ hơn */
+  width: 111px;
+  /* Chiều rộng logo mặc định là cố định */
+  max-width: 100%;
+  /* Khi màn hình nhỏ hơn thì logo sẽ có kích thước nhỏ hơn */
   margin: 10px 0;
 }
 
 /* ------- TÌM KIẾM ------- */
 /* Class cha của cả form-search và btn-search. Đẩy form tìm kiếm sang bên phải menu */
 .search-container {
-  margin-left: auto; /* Đẩy form sang phải khi đủ chỗ trên cùng 1 dòng */
-  display: flex; /* Biến form thành flex container để căn chỉnh input/button */
-  align-items: center; /* Căn giữa dọc cho search box và Search button */
-  padding: 5px 25px 5px 15px; /* Khoảng cách đồng đều: trên phải dưới trái */
-  min-height: 30px; /* Đảm bảo chiều cao tối thiểu đồng đều */
-  flex-shrink: 0; /* Không cho phép search container bị co lại */
+  margin-left: auto;
+  /* Đẩy form sang phải khi đủ chỗ trên cùng 1 dòng */
+  display: flex;
+  /* Biến form thành flex container để căn chỉnh input/button */
+  align-items: center;
+  /* Căn giữa dọc cho search box và Search button */
+  padding: 5px 25px 5px 15px;
+  /* Khoảng cách đồng đều: trên phải dưới trái */
+  min-height: 30px;
+  /* Đảm bảo chiều cao tối thiểu đồng đều */
+  flex-shrink: 0;
+  /* Không cho phép search container bị co lại */
 }
 
 .form-search {
-  margin-right: 5px; /* Tạo khoảng cách nhỏ giữa ô input và nút tìm kiếm */
+  margin-right: 5px;
+  /* Tạo khoảng cách nhỏ giữa ô input và nút tìm kiếm */
 }
 
 .btn-search {
