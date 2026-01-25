@@ -1,37 +1,49 @@
 /* Giới Thiệu Page - Minimal overrides only */
 
+/* Add internal padding to contents */
+.contents {
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+}
+
 /* Section titles - reuse category styling */
 .section-title {
   font-weight: bold;
   text-align: center;
-  font-size: 20px;
-  padding: 12px 0;
-  background-color: #0070D1;
+  font-size: 16px;
+  padding: 10px 0;
+  background-color: #0070d1;
   color: #eee;
-  margin: 30px 0 20px 0;
-  border-radius: 4px;
+  margin: 20px 0 15px 0;
 }
 
 .about-hero {
   text-align: center;
   margin-bottom: 40px;
   padding: 40px 20px;
-  background: linear-gradient(135deg, #0070D1 0%, #003791 100%);
-  border-radius: 8px;
+  /* background-image: url('/img/banner-3-small.png'); */
+  /* background-size: cover; */
+  /* background-position: center; */
+  /* background-attachment: fixed; */
+  position: relative;
+  /* border-radius: 8px; */
   color: #FFFFFF;
+  background: linear-gradient(rgba(14, 9, 61, 0.253), rgba(0, 55, 145, 0.45)), url('/img/banner-1.jpg');
+}
+
+.about-hero h1,
+.about-hero p {
+  position: relative;
+  z-index: 2;
 }
 
 .about-hero h1 {
-  font-size: 48px;
   font-weight: bold;
   margin-bottom: 16px;
-  letter-spacing: 1px;
 }
 
 .about-hero p {
-  font-size: 18px;
-  font-weight: 300;
-  letter-spacing: 0.5px;
   line-height: 1.6;
 }
 
@@ -55,22 +67,19 @@
 
 .info-card:hover {
   box-shadow: 0 8px 24px rgba(0, 112, 209, 0.15);
-  border-color: #0070D1;
+  border-color: #0070d1;
   transform: translateY(-4px);
 }
 
 .info-card h2 {
-  color: #0070D1;
-  font-size: 18px;
-  font-weight: 600;
+  color: #0070d1;
+  font-weight: bold;
   margin-bottom: 12px;
-  border-bottom: 3px solid #0070D1;
+  border-bottom: 3px solid #0070d1;
   padding-bottom: 8px;
 }
 
 .info-card p {
-  color: #1F1F1F;
-  font-size: 14px;
   line-height: 1.8;
   text-align: justify;
 }
@@ -92,7 +101,7 @@
 }
 
 .feature-item:hover {
-  border-color: #0070D1;
+  border-color: #0070d1;
   box-shadow: 0 4px 16px rgba(0, 112, 209, 0.12);
   transform: translateY(-2px);
 }
@@ -103,24 +112,20 @@
   justify-content: center;
   width: 44px;
   height: 44px;
-  background: #0070D1;
+  background: #0070d1;
   color: #FFFFFF;
   border-radius: 50%;
-  font-size: 24px;
   font-weight: bold;
   margin-bottom: 12px;
 }
 
 .feature-item h3 {
-  color: #000000;
-  font-size: 15px;
-  font-weight: 600;
+  font-weight: bold;
   margin-bottom: 10px;
 }
 
 .feature-item p {
   color: #5F5F5F;
-  font-size: 13px;
   line-height: 1.6;
 }
 
