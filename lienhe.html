@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 
 <head>
     <meta charset="UTF-8">
@@ -7,6 +7,7 @@
     <title>TechToys VN - Liên hệ</title>
     <link rel="icon" type="image/png" href="img/favicon.png" />
     <link rel="stylesheet" href="css/main.css?v=2">
+    <link rel="stylesheet" href="css/lienhe.css">
 </head>
 
 <body>
@@ -16,58 +17,161 @@
         <!-- HEADER -->
         <techtoys-header></techtoys-header>
 
+      <div class="category">LIÊN HỆ</div>
+
+        <!-- 'Hero' Section -->
+        <!-- <div class="contact-hero">
+            <img src="img/banner-1.jpg" alt="TechToys VN Contact" class="contact-hero-img" />
+            <div class="contact-hero-text">
+                <h1>Liên Hệ Với Chúng Tôi</h1>
+                <p>Chúng tôi luôn sẵn sàng lắng nghe và giúp đỡ bạn</p>
+            </div>
+        </div> -->
 
         <div class="contents">
-            <div class="category">LIÊN HỆ</div>
-            <div class="forms">
-                <label for="name">Họ và tên:<sup>*</sup></label><br>
-                <input type="text" name="" id="name" required placeholder="Nhập họ tên quý khách hàng"><br>
-                <label for="address">Địa chỉ:<sup>*</sup></label><br>
-                <input type="text" name="" id="address" required placeholder="Nhập địa chỉ quý khách hàng"><br>
-                <label for="telephone">Số điện thoại:<sup>*</sup></label><br>
-                <input type="tel" name="" id="telephone" required placeholder="Nhập số điện thoại quý khách hàng"><br>
-                <label for="email">Email:<sup>*</sup></label><br>
-                <input type="email" name="" id="email" required placeholder="Nhập email quý khách hàng"><br>
-                <label for="message">Nội dung:<sup>*</sup></label><br>
-                <textarea name="" id="message" required placeholder="Nhập lời nhắn của quý khách hàng"></textarea><br>
 
-                <input type="submit" value="Gửi đi" class="input-submit">
-                <input type="button" value="Nhập lại" class="input-reset">
+            <!-- Contact Info Cards -->
+            <div class="contact-info-cards">
+                <div class="info-card contact-card">
+                    <div class="card-icon">📞</div>
+                    <h3>Hotline</h3>
+                    <p><strong>113 - 114</strong></p>
+                    <p class="small-text">Hỗ trợ 24/7</p>
+                </div>
+
+                <div class="info-card contact-card">
+                    <div class="card-icon">📍</div>
+                    <h3>Địa Chỉ</h3>
+                    <p><strong>Số 1 Hoàng Hoa Thám</strong></p>
+                    <p class="small-text">Ba Đình, Hà Nội</p>
+                </div>
+
+                <div class="info-card contact-card">
+                    <div class="card-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p><strong>canhsathinhsu@techtoys.vn</strong></p>
+                    <p class="small-text">Phản hồi trong 2 giờ</p>
+                </div>
+
+                <div class="info-card contact-card">
+                    <div class="card-icon">🕐</div>
+                    <h3>Giờ Làm Việc</h3>
+                    <p><strong>22:00 đêm - 5:00 sáng</strong></p>
+                    <p class="small-text">7 ngày / tuần 365 ngày/năm</p>
+                </div>
             </div>
 
-            <div class="map">
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3936.1305565672424!2d105.82993832721691!3d21.04040118044312!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135abdd7b184ea9%3A0x3a361c13ef60b44a!2zVsSDbiBwaMOybmcgVGjhu6cgdMaw4bubbmcgQ2jDrW5oIHBo4bun!5e0!3m2!1sen!2s!4v1769177671530!5m2!1sen!2s"
-                    width="440" height="300" style="border:0;" allowfullscreen="" loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
-            <div class="address">
-                <p>Hotline: 113 - 114</p>
-                <p>
-                    Địa chỉ: Số 1 Hoàng Hoa Thám, Ba Đình, Hà Nội
-                </p>
-                <p>
-                    Facebook:
-                    <a href="https://vpcp.chinhphu.vn">https://vpcp.chinhphu.vn</a>
-                </p>
+            <!-- Main Contact Section -->
+            <div class="contact-section">
+                <!-- Form Section -->
+                <div class="form-container">
+                    <h2 class="section-title">Gửi Thông Tin Cho Chúng Tôi</h2>
+                    <form class="contact-form" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Họ và Tên <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" required placeholder="Nhập họ tên của bạn" />
+                        </div>
 
-                <p>
-                    Quý khách vui lòng nhập thông tin để được hỗ trợ sớm nhất. Xin
-                    cảm ơn quý khách!
-                </p>
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="Nhập email của bạn" />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telephone">Số Điện Thoại <span class="required">*</span></label>
+                            <input type="tel" id="telephone" name="telephone" required placeholder="Nhập số điện thoại của bạn" />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Địa Chỉ</label>
+                            <input type="text" id="address" name="address" placeholder="Nhập địa chỉ của bạn" />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Chủ Đề <span class="required">*</span></label>
+                            <select id="subject" name="subject" required>
+                                <option value="">-- Chọn chủ đề --</option>
+                                <option value="product">Tư vấn sản phẩm</option>
+                                <option value="issue">Báo cáo vấn đề</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="partnership">Hợp tác kinh doanh</option>
+                                <option value="other">Khác</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Nội Dung Tin Nhắn <span class="required">*</span></label>
+                            <textarea id="message" name="message" required placeholder="Nhập nội dung tin nhắn của bạn..."></textarea>
+                        </div>
+
+                        <div class="form-buttons">
+                            <button type="submit" class="btn btn-primary">Gửi Tin Nhắn</button>
+                            <button type="reset" class="btn btn-secondary">Xóa Dữ Liệu</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Map Section -->
+                <div class="map-container">
+                    <h2 class="section-title">Vị Trí Của Chúng Tôi</h2>
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3936.1305565672424!2d105.82993832721691!3d21.04040118044312!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135abdd7b184ea9%3A0x3a361c13ef60b44a!2zVsSDbiBwaMOybmcgVGjhu6cgdMaw4bubbmcgQ2jDrW5oIHBo4bun!5e0!3m2!1sen!2s!4v1769177671530!5m2!1sen!2s" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
             </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section">
+                <h2 class="section-title">Câu Hỏi Thường Gặp</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>❓ Thời gian xử lý đơn hàng bao lâu?</h4>
+                        <p>Chúng tôi xử lý đơn hàng trong vòng 24 giờ sau khi nhận được thông tin và thanh toán hoàn toàn. Hàng sẽ được gửi đi trong ngày hôm sau hoặc tối đa 2 ngày làm việc.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>❓ Có hỗ trợ giao hàng toàn quốc không?</h4>
+                        <p>Có, TechToys VN cung cấp dịch vụ giao hàng toàn quốc thông qua các đối tác logistics uy tín như GHN, Grab, Shopee Express, v.v. Phí giao hàng sẽ được tính dựa trên khoảng cách và khối lượng.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>❓ Chính sách bảo hành như thế nào?</h4>
+                        <p>Tất cả sản phẩm của chúng tôi đều có bảo hành chính hãng từ nhà sản xuất, tầm 12-24 tháng tùy sản phẩm. Chúng tôi hỗ trợ khiếu nại và bảo hành miễn phí trong thời gian quy định.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>❓ Có chính sách trả hàng nếu không hài lòng không?</h4>
+                        <p>Có, bạn có thể trả hàng trong vòng 7 ngày nếu sản phẩm chưa được sử dụng hoặc còn nguyên vẹn. Chúng tôi sẽ hoàn tiền 100% sau khi kiểm nhận hàng trả.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>❓ Có phương thức thanh toán nào?</h4>
+                        <p>Chúng tôi hỗ trợ thanh toán: Tiền mặt (khi giao hàng), Chuyển khoản ngân hàng, Ví điện tử (MoMo, ZaloPay, ViettelPay), Thẻ tín dụng, và Mua trước trả sau (BNPL).</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>❓ Làm sao để theo dõi đơn hàng của tôi?</h4>
+                        <p>Sau khi đặt hàng, bạn sẽ nhận được mã theo dõi qua email và SMS. Bạn có thể sử dụng mã này để theo dõi đơn hàng trên website hoặc ứng dụng của nhà logistics tương ứng.</p>
+                    </div>
+                </div>
+            </div>
+
         </div>
 
-
         <!-- FOOTER -->
-
         <techtoys-footer></techtoys-footer>
-
 
     </div>
 
     <!-- LINK DEN js/main.js -->
     <script src="js/main.js"></script>
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            alert('Cảm ơn bạn đã liên hệ! Chúng tôi sẽ phản hồi sớm nhất có thể.');
+            event.target.reset();
+        }
+    </script>
 </body>
 
 </html>
