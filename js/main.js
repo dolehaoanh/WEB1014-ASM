@@ -78,8 +78,8 @@ class TechToysFooter extends HTMLElement {
                     <img src="img/logo.png" alt="TechToys VN Logo" class="footer-logo" />
                 </a>
                 <p>TechToys VN - Nhà phân phối chính hãng các sản phẩm PlayStation và phụ kiện gaming tại Việt Nam. Cam kết sản phẩm chính hãng, giá tốt nhất.</p>
-                <p>                &copy; 2026 TechToys VN.<br/> 
-                Noooooooo..... rights reserved!
+                <p>                &copy; 2026 TechToys VN. 
+                Nooo...... rights reserved!
                 </p>
             </div>
             <div class="footer-column">

@@ -79,11 +79,12 @@ techtoys-footer {
 
 .footer-column h4 {
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.5px;
   margin-bottom: 20px;
   color: #fff;
+  font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
 }
 
 .footer-column ul {
@@ -93,7 +94,7 @@ techtoys-footer {
 }
 
 .footer-column li {
-  margin-bottom: 12px;
+  margin-bottom: 6px;
 }
 
 .footer-column a {
@@ -400,6 +401,8 @@ techtoys-footer {
   border: none;
   border-radius: 3px;
   cursor: pointer;
+  font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 400;
 }
 
 /* ------- FORM LIÊN HỆ ------- */
