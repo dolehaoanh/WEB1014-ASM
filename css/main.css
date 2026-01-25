@@ -268,10 +268,18 @@ techtoys-footer {
   box-shadow: 0 0 5px #0070d1;
 }
 
+.product-items a:has(.product-img) {
+  display: block;
+  line-height: 0;
+  font-size: 0;
+  text-align: center;
+}
+
 .product-img {
   width: 66%;
   height: auto;
-  padding: 10px 0;
+  object-fit: contain;
+  display: inline-block;
 }
 
 .product-price {
