@@ -38,6 +38,11 @@
   margin: 0;
 }
 
+.about-title {
+  font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 400;
+}
+
 .about-hero p {
   line-height: 1.6;
   margin-top: 8px;
@@ -77,6 +82,7 @@
 .info-card p {
   line-height: 1.8;
   text-align: justify;
+  font-size: 14px;
 }
 
 .features-grid {

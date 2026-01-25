@@ -34,7 +34,7 @@ techtoys-footer {
 
 techtoys-header {
   /* Ngoài cách này còn cách position:fixed với top: 0; và left: 0; */
-  /* (xem video 158. Position Fixed trên Udemy WEB1014 */
+  /* (xem video 158. Position Fixed trên Udemy WEB1014 & 159 Position Sticky */
   /* (https://fpl.udemy.com/course/in-depth-html-css-course-build-responsive-websites/learn/lecture/13720618#overview) */
   position: sticky; /* Giữ header cố định ở đầu trang khi cuộn xuống */
   top: 0; /* Dính vào vị trí trên cùng (0px từ đỉnh màn hình) */
@@ -222,13 +222,14 @@ techtoys-footer {
 
 /* ------- DANH MỤC ------- */
 .category {
-  font-weight: bold;
+  font-weight: 400;
   text-align: center;
   font-size: 16px;
   padding: 10px 0;
   background-color: #0070d1;
   color: #eee;
   margin-top: 0;
+  font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
 }
 
 /* ------- SẢN PHẨM ------- */
@@ -354,7 +355,7 @@ techtoys-footer {
   line-height: 25px;
   margin: 0 20px 20px;
   padding-bottom: 10px;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 /* ------- FOOTER CŨ (dự phòng) ------- */

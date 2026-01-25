@@ -77,7 +77,8 @@
 
 .hot-news-content .intro {
     margin: 0;
-    font-size: 13px;
+    font-size: 14px; /* match global .intro */
+    line-height: 25px;
 }
 
 /* Danh mục tin */
