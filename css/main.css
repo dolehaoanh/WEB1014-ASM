@@ -33,6 +33,9 @@ techtoys-footer {
 }
 
 techtoys-header {
+  /* Ngoài cách này còn cách position:fixed với top: 0; và left: 0; */
+  /* (xem video 158. Position Fixed trên Udemy WEB1014 */
+  /* (https://fpl.udemy.com/course/in-depth-html-css-course-build-responsive-websites/learn/lecture/13720618#overview) */
   position: sticky; /* Giữ header cố định ở đầu trang khi cuộn xuống */
   top: 0; /* Dính vào vị trí trên cùng (0px từ đỉnh màn hình) */
   z-index: 999; /* Độ ưu tiên hiển thị cao để header luôn nằm trên các phần tử khác */
@@ -45,7 +48,7 @@ techtoys-header {
 techtoys-footer {
   background: #003791;
   border-top: 1px solid #ddd;
-  padding: 48px 24px;
+  padding: 24px 24px;
 }
 
 .footer-container {
@@ -53,7 +56,7 @@ techtoys-footer {
   margin: 0 auto;
   display: grid;
   grid-template-columns: 2fr 1fr 1fr 1fr;
-  gap: 48px;
+  gap: 24px;
 }
 
 .footer-brand p {
@@ -106,8 +109,8 @@ techtoys-footer {
 
 .footer-bottom {
   max-width: 1280px;
-  margin: 40px auto 0;
-  padding-top: 24px;
+  margin: 20px auto 0;
+  padding-top: 12px;
   border-top: 1px solid #ddd;
   text-align: center;
   color: #fff;
