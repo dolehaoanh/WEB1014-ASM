@@ -263,6 +263,8 @@ techtoys-footer {
 .product-name a {
   text-decoration: none;
   color: #003791;
+  font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 400;
 }
 
 .product-name a:hover {
