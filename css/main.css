@@ -290,9 +290,10 @@ techtoys-footer {
 }
 
 .product-price {
-  font-weight: bold;
+  font-weight: 400;
   color: #0070d1;
   font-size: 12px;
+  font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
 }
 
 .order-button {
