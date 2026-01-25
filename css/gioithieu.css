@@ -1,10 +1,7 @@
-/* Giới Thiệu Page - Minimal overrides only */
-
-/* Add internal padding to contents */
+/* Trang Giới thiệu - cố gắng dùng lại từ main.css càng nhiều càng tốt nên ở đây chỉ chứa styling khác biệt */
+/* Thêm padding 'nội bộ' cho phần contents */
 .contents {
-  padding-left: 20px;
-  padding-right: 20px;
-  padding-bottom: 20px;
+  padding: 20px 20px;
 }
 
 /* Section titles - reuse category styling */
@@ -18,33 +15,40 @@
   margin: 20px 0 15px 0;
 }
 
+/* Phần 'hero' Giới thiệu - ảnh ở dạng 'responsive image' & có text overlay */
 .about-hero {
-  text-align: center;
-  margin-bottom: 40px;
-  padding: 40px 20px;
-  /* background-image: url('/img/banner-3-small.png'); */
-  /* background-size: cover; */
-  /* background-position: center; */
-  /* background-attachment: fixed; */
   position: relative;
-  /* border-radius: 8px; */
-  color: #FFFFFF;
-  background: linear-gradient(rgba(14, 9, 61, 0.253), rgba(0, 55, 145, 0.45)), url('/img/banner-1.jpg');
+  overflow: hidden;
 }
 
-.about-hero h1,
-.about-hero p {
-  position: relative;
-  z-index: 2;
+.about-hero-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.about-hero-text {
+position: absolute;
+inset: 0;
+display: flex;
+flex-direction: column;
+justify-content: center;
+/* align-items: center; */
+text-align: center;
+background: rgba(0, 55, 145, 0.45);
+/* padding: 40px 20px; */
 }
 
 .about-hero h1 {
   font-weight: bold;
-  margin-bottom: 16px;
+  color: #FFFFFF;
+  margin: 0;
 }
 
 .about-hero p {
+  color: #FFFFFF;
   line-height: 1.6;
+  margin: 8px 0 0 0;
 }
 
 /* Info container - 2 columns per row */
