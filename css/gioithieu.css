@@ -1,10 +1,7 @@
-/* Trang Giới thiệu - cố gắng dùng lại từ main.css càng nhiều càng tốt nên ở đây chỉ chứa styling khác biệt */
-/* Thêm padding 'nội bộ' cho phần contents */
 .contents {
-  padding: 20px 20px;
+  padding: 20px;
 }
 
-/* Section titles - reuse category styling */
 .section-title {
   font-weight: bold;
   text-align: center;
@@ -15,7 +12,6 @@
   margin: 20px 0 15px 0;
 }
 
-/* Phần 'hero' Giới thiệu - ảnh ở dạng 'responsive image' & có text overlay */
 .about-hero {
   position: relative;
   overflow: hidden;
@@ -28,30 +24,25 @@
 }
 
 .about-hero-text {
-position: absolute;
-inset: 0;
-display: flex;
-flex-direction: column;
-justify-content: center;
-/* align-items: center; */
-text-align: center;
-background: rgba(0, 55, 145, 0.45);
-/* padding: 40px 20px; */
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  background: rgba(0, 55, 145, 0.45);
 }
 
-.about-hero h1 {
-  font-weight: bold;
+.about-hero h1, .about-hero p {
   color: #FFFFFF;
   margin: 0;
 }
 
 .about-hero p {
-  color: #FFFFFF;
   line-height: 1.6;
-  margin: 8px 0 0 0;
+  margin-top: 8px;
 }
 
-/* Info container - 2 columns per row */
 .info-container {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -59,7 +50,6 @@ background: rgba(0, 55, 145, 0.45);
   margin-bottom: 40px;
 }
 
-/* Reuse product-items styling for info-card */
 .info-card {
   background: #FFFFFF;
   border: 1px solid #eee;
@@ -78,6 +68,7 @@ background: rgba(0, 55, 145, 0.45);
 .info-card h2 {
   color: #0070d1;
   font-weight: bold;
+  font-size: 14px;
   margin-bottom: 12px;
   border-bottom: 3px solid #0070d1;
   padding-bottom: 8px;
@@ -88,7 +79,6 @@ background: rgba(0, 55, 145, 0.45);
   text-align: justify;
 }
 
-/* Features grid */
 .features-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -125,6 +115,7 @@ background: rgba(0, 55, 145, 0.45);
 
 .feature-item h3 {
   font-weight: bold;
+  font-size: 14px;;
   margin-bottom: 10px;
 }
 
@@ -133,7 +124,6 @@ background: rgba(0, 55, 145, 0.45);
   line-height: 1.6;
 }
 
-/* Video section */
 .youtube-wrapper {
   position: relative;
   width: 100%;
@@ -155,7 +145,6 @@ background: rgba(0, 55, 145, 0.45);
   border-radius: 8px;
 }
 
-/* Mobile responsive */
 @media (max-width: 768px) {
   .about-hero h1 {
     font-size: 32px;
@@ -184,8 +173,7 @@ background: rgba(0, 55, 145, 0.45);
     grid-template-columns: 1fr;
   }
 
-  .info-card,
-  .feature-item {
+  .info-card, .feature-item {
     padding: 16px;
   }
 }
