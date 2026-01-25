@@ -342,12 +342,15 @@ techtoys-footer {
 .news {
   overflow: auto;
   border: 1px solid #eee;
+  margin-bottom: 15px;
+  padding: 15px 0 0 0;
 }
 
 .intro {
   text-align: justify; /* Căn đều 2 bên lề văn bản */
   line-height: 25px;
-  margin: 0 20px 10px;
+  margin: 0 20px 20px;
+  padding-bottom: 10px;
   font-size: 12px;
 }
 

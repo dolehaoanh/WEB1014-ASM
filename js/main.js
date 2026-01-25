@@ -78,6 +78,9 @@ class TechToysFooter extends HTMLElement {
                     <img src="img/logo.png" alt="TechToys VN Logo" class="footer-logo" />
                 </a>
                 <p>TechToys VN - Nhà phân phối chính hãng các sản phẩm PlayStation và phụ kiện gaming tại Việt Nam. Cam kết sản phẩm chính hãng, giá tốt nhất.</p>
+                <p>                &copy; 2026 TechToys VN.<br/> 
+                Noooooooo..... rights reserved!
+                </p>
             </div>
             <div class="footer-column">
                 <h4>Sản phẩm</h4>
@@ -111,8 +114,7 @@ class TechToysFooter extends HTMLElement {
             <p>
                 Instructor: Ms. Lê Thị Hàng (hanglt73) at FPT Polytechnic Hanoi<br />
                 Design by Tuấn Đỗ Haò Anh (Lê Quốc Tuấn) <br>
-                PH63193 - WEB1014 - GA21101 - SP26<br />
-                &copy; 2026 TechToys VN. Noooooooo..... rights reserved!
+                PH63193 - WEB1014 - GA21101 - SP26
             </p>
         </div>
         `;
