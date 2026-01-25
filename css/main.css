@@ -1,0 +1,429 @@
+/* 
+BẢNG MÀU:
+#0070D1 Xanh dương PS5 - nút bấm, link
+#003791 Xanh dương đậm - hover nút bấm, link
+#F5F5F5 Xám nhạt - nền bảng, khối phụ
+#1F1F1F Xám đậm
+#5F5F5F Xám cho footer, disclaimer
+#000000 Chữ đen trên nền trắng, thanh điều hướng, footer
+#FFFFFF Chữ trắng trên nền đen, nền chính
+*/
+
+* {
+  box-sizing: border-box; /* Giúp tính toán kích thước phần tử dễ dàng hơn */
+  margin: 0;
+}
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  padding: 0; /* Xóa khoảng trắng mặc định của trình duyệt */
+  background-color: #eee; /* Màu nền dự phòng nếu ảnh không tải được */
+  /* Dùng linear-gradient để tạo lớp phủ màu xám mờ đè lên ảnh (làm dịu) */
+  background-image:
+    linear-gradient(rgba(238, 238, 238, 0.9), rgba(238, 238, 238, 0.9)),
+    url("../img/bg-pattern2.png");
+  background-repeat: repeat; /* Lặp lại ảnh theo cả chiều ngang và dọc */
+  background-attachment: fixed; /* Giữ nền cố định khi cuộn trang */
+  -webkit-font-smoothing: antialiased; /* Giúp chữ hiển thị sắc nét hơn trên màn hình Mac/iOS */
+}
+
+techtoys-header,
+techtoys-footer {
+  display: block;
+}
+
+techtoys-header {
+  position: sticky; /* Giữ header cố định ở đầu trang khi cuộn xuống */
+  top: 0; /* Dính vào vị trí trên cùng (0px từ đỉnh màn hình) */
+  z-index: 999; /* Độ ưu tiên hiển thị cao để header luôn nằm trên các phần tử khác */
+  background-color: #fff; /* Màu nền trắng để nội dung bên dưới không lộ qua header khi cuộn */
+  width: 100%; /* Chiếm toàn bộ chiều rộng màn hình */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Bóng đổ nhẹ bên dưới header tạo hiệu ứng nổi và phân tách với nội dung */
+}
+
+/* ------- FOOTER ------- */
+techtoys-footer {
+  background: #003791;
+  border-top: 1px solid #ddd;
+  padding: 48px 24px;
+}
+
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+}
+
+.footer-brand p {
+  color: #fff;
+  font-size: 14px;
+  margin-top: 16px;
+  line-height: 1.7;
+}
+
+.footer-logo {
+  max-width: 120px;
+  height: auto;
+  margin-bottom: 16px;
+}
+
+.footer-logo-link {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.footer-column h4 {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding-left: 0; /* Xóa thụt lề mặc định của UL */
+  margin-left: 0;
+}
+
+.footer-column li {
+  margin-bottom: 12px;
+}
+
+.footer-column a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+  color: #007bff;
+}
+
+.footer-bottom {
+  max-width: 1280px;
+  margin: 40px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  color: #fff;
+  font-size: 14px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  line-height: 1.6;
+}
+
+/* ------- NÚT BẤM CHUNG ------- */
+.button {
+  background-color: #0070d1;
+  color: #fff;
+  border-radius: 20px;
+  font-weight: bold;
+  padding: 10px 24px;
+}
+
+.button:hover {
+  background-color: #003791;
+}
+
+/* ------- CONTAINER CHÍNH ------- */
+.container {
+  max-width: 900px;
+  margin: 0 auto; /* Canh giữa trang, 0 là trên dưới, auto là trái phải */
+  background-color: #fff;
+}
+
+/* ------- HEADER ------- */
+.header {
+  background-color: #fff;
+  position: relative; /* Cần để đặt vị trí của các thành phần con một cách tuyệt đối */
+}
+
+.img-logo {
+  width: 250px; /* Chiều rộng logo mặc định là cố định */
+  max-width: 100%; /* Khi màn hình nhỏ hơn 250px thì logo sẽ có kích thước nhỏ hơn */
+  padding: 20px 25px;
+  cursor: pointer; /* Đổi sprite của chuột khi hover vào nút */
+}
+
+.img-social-media {
+  width: 96px;
+  /* Cần cả 4 dòng dưới đây để căn phải logo và vào giữa theo chiều dọc của header */
+  right: 25px; /* Trùng padding của logo */
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+/* ------- MENU ĐIỀU HƯỚNG ------- */
+.menu {
+  min-height: 40px; /* Thay vì height cố định, dùng min-height để menu có thể mở rộng khi search box xuống dòng */
+  border: 1px solid;
+  background-color: #003791;
+  /* display: flex; là cách sắp xếp các phần tử con bên trong container theo hàng hoặc cột.
+     Dễ dàng căn chỉnh theo chiều ngang (justify-content) và chiều dọc (align-items).
+     Rất hữu ích để tạo bố cục linh hoạt mà không cần dùng float hay line-height. */
+  display: flex;
+  flex-wrap: wrap; /* Cho phép các phần tử con xuống dòng khi không đủ chỗ */
+  align-items: center; /* Căn giữa dọc */
+}
+
+.menu ul {
+  padding: 0 0 0 15px; /* Xóa khoảng trong mặc định khoảng 40px bên trái của <ul> */
+  display: flex;
+  justify-content: flex-start; /* Căn trái toàn bộ menu */
+}
+
+.menu ul li {
+  list-style: none;
+  padding: 0 10px;
+  white-space: nowrap; /* Ngăn chữ bị xuống dòng khi màn hình nhỏ */
+  height: 40px; /* Chiều cao cố định bằng với menu */
+  display: flex;
+  align-items: center; /* Dùng flexbox để căn giữa chữ theo chiều dọc */
+}
+
+.menu ul li:hover {
+  background-color: #0070d1;
+}
+
+.menu ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.menu ul li a:hover {
+  color: #fff;
+  text-decoration: underline;
+  cursor: pointer; /* Đổi sprite của chuột khi hover vào nút */
+}
+
+/* ------- BANNER ------- */
+.img-banner {
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+  display: block; /* Loại bỏ khoảng trắng mặc định (inline spacing) dưới ảnh */
+}
+
+/* ------- DANH MỤC ------- */
+.category {
+  font-weight: bold;
+  text-align: center;
+  font-size: 16px;
+  padding: 10px 0;
+  background-color: #0070d1;
+  color: #eee;
+  margin-top: 0;
+}
+
+/* ------- SẢN PHẨM ------- */
+.product {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 3px;
+  padding: 3px 6px;
+}
+
+.product-items {
+  border: 1px solid #eee;
+  text-align: center;
+  margin: 5px 3px;
+  display: flex; /* Chuyển thẻ chứa thẻ sản phẩm thành dạng flex container */
+  flex-direction: column; /* Sắp xếp các phần tử con (tên, ảnh, giá, nút) theo chiều dọc */
+  justify-content: space-between; /* Đẩy các phần tử ra xa nhau, giúp nút bấm luôn nằm dưới cùng */
+}
+
+.product-name {
+  font-weight: bold;
+  font-size: 12px;
+  padding: 5px 0;
+  min-height: 50px; /* Đặt chiều cao tối thiểu tương đương 2 dòng text --> tên ngắn hay dài đều chiếm không gian bằng nhau, tránh xô lệch ảnh bên dưới */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Căn giữa nội dung chữ theo chiều dọc trong khoảng không gian 50px */
+}
+
+.product-name a {
+  text-decoration: none;
+  color: #003791;
+}
+
+.product-name a:hover {
+  text-decoration: underline;
+}
+
+.product-items img:hover {
+  box-shadow: 0 0 5px #0070d1;
+}
+
+.product-img {
+  width: 66%;
+  height: auto;
+  padding: 10px 0;
+}
+
+.product-price {
+  font-weight: bold;
+  color: #0070d1;
+  font-size: 12px;
+}
+
+.order-button {
+  background-color: #003791;
+  border-radius: 3px;
+  border: none;
+  margin: 5px auto 15px; /* auto ở trái/phải giúp căn giữa nút bấm, 15px ở dưới tạo khoảng cách đáy */
+  height: 25px;
+  padding: 0 10px;
+}
+
+.order-button:hover {
+  background-color: #0070d1;
+  cursor: pointer; /* Đổi sprite của chuột khi hover vào nút */
+}
+
+.order-button a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.order-button a:hover {
+  text-decoration: underline;
+}
+
+/* ------- TIN TỨC ------- */
+.title {
+  font-weight: bold;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.title a {
+  color: #003791;
+  text-decoration: none;
+}
+
+.title a:hover {
+  text-decoration: underline;
+}
+
+.img-news {
+  width: 300px;
+  margin: 0 10px;
+  float: left;
+}
+
+.img-news:hover {
+  box-shadow: 0 0 5px #0070d1;
+}
+
+.news {
+  overflow: auto;
+  border: 1px solid #eee;
+}
+
+.intro {
+  text-align: justify; /* Căn đều 2 bên lề văn bản */
+  line-height: 25px;
+  margin: 0 20px 10px;
+  font-size: 12px;
+}
+
+/* ------- FOOTER CŨ (dự phòng) ------- */
+.footer {
+  background-color: #003791;
+  color: #fff;
+  text-align: left;
+  font-size: 11px;
+  padding: 10px 20px;
+}
+
+.img-footer {
+  width: 111px; /* Chiều rộng logo mặc định là cố định */
+  max-width: 100%; /* Khi màn hình nhỏ hơn thì logo sẽ có kích thước nhỏ hơn */
+  margin: 10px 0;
+}
+
+/* ------- TÌM KIẾM ------- */
+/* Class cha của cả form-search và btn-search. Đẩy form tìm kiếm sang bên phải menu */
+.search-container {
+  margin-left: auto; /* Đẩy form sang phải khi đủ chỗ trên cùng 1 dòng */
+  display: flex; /* Biến form thành flex container để căn chỉnh input/button */
+  align-items: center; /* Căn giữa dọc cho search box và Search button */
+  padding: 5px 25px 5px 15px; /* Khoảng cách đồng đều: trên phải dưới trái */
+  min-height: 30px; /* Đảm bảo chiều cao tối thiểu đồng đều */
+  flex-shrink: 0; /* Không cho phép search container bị co lại */
+}
+
+.form-search {
+  margin-right: 5px; /* Tạo khoảng cách nhỏ giữa ô input và nút tìm kiếm */
+}
+
+.btn-search {
+  padding: 3px 5px;
+  background-color: #0070d1;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+/* ------- FORM LIÊN HỆ ------- */
+.forms {
+  float: left;
+  width: 400px;
+  margin: 15px 0 10px 25px;
+  font-size: 11px;
+}
+
+sup {
+  color: #c1080f;
+}
+
+.forms input {
+  width: 330px;
+  height: 30px;
+  border: 1px solid #0070d1;
+  border-radius: 6px;
+}
+
+.forms .input-submit,
+.forms .input-reset {
+  margin-top: 10px;
+  background-color: #0070d1;
+  border: none;
+  color: #fff;
+  width: 66px;
+}
+
+textarea {
+  width: 330px;
+  height: 100px;
+  border: 1px solid #0070d1;
+  border-radius: 6px;
+}
+
+.map {
+  margin-top: 22px;
+}
+
+.address {
+  color: #003791;
+  margin: 50px 0 25px 25px;
+  line-height: 15px;
+  font-size: 11px;
+}

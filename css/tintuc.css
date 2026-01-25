@@ -1,6 +1,6 @@
 /* 
-    news.css - Định dạng riêng cho trang Tin Tức
-    Tái sử dụng từ index.css: .title, .intro, .category, .container
+    tintuc.css - Định dạng riêng cho trang Tin Tức (main.css đã quá dài)
+    Tái sử dụng từ main.css: .title, .intro, .category, .container
     Ghi đè: .news, .img-news để sửa lỗi layout
 */
 
@@ -39,7 +39,7 @@
     padding-right: 10px;
 }
 
-/* Phần tin nóng nhất */
+/* Phần tin nóng */
 .hot-news {
     position: relative;
     margin-bottom: 20px;
@@ -80,7 +80,7 @@
     font-size: 13px;
 }
 
-/* Danh mục tin tức */
+/* Danh mục tin */
 .news-categories {
     display: flex;
     gap: 10px;
@@ -107,7 +107,7 @@
     border-color: #0070D1;
 }
 
-/* Phân trang */
+/* "Phân trang" (pagination) */
 .pagination {
     display: flex;
     justify-content: center;
@@ -133,7 +133,7 @@
     border-color: #0070D1;
 }
 
-/* Responsive - Màn hình nhỏ */
+/* "Responsive" (thiết lập cho màn hình nhỏ) */
 @media (max-width: 600px) {
     .news {
         flex-direction: column;
