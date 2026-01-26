@@ -34,7 +34,8 @@
   background: rgba(0, 55, 145, 0.45);
 }
 
-.about-hero h1, .about-hero p {
+.about-hero h1,
+.about-hero p {
   color: #FFFFFF;
   margin: 0;
 }
@@ -91,6 +92,7 @@
   line-height: 1.8;
   text-align: justify;
   font-size: 14px;
+  font-weight: 500;
 }
 
 .features-grid {
@@ -129,7 +131,8 @@
 
 .feature-item h3 {
   font-weight: 400;
-  font-size: 14px;;
+  font-size: 14px;
+  ;
   margin-bottom: 10px;
   font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
 }
@@ -137,6 +140,7 @@
 .feature-item p {
   line-height: 1.8;
   font-size: 14px;
+  font-weight: 500;
 }
 
 .youtube-wrapper {
@@ -188,7 +192,8 @@
     grid-template-columns: 1fr;
   }
 
-  .info-card, .feature-item {
+  .info-card,
+  .feature-item {
     padding: 16px;
   }
 }

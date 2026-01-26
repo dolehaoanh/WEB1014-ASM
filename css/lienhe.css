@@ -66,12 +66,14 @@
 .lienhe-card p {
   margin: 4px 0;
   line-height: 1.5;
+  font-weight: 500;
 }
 
 .lienhe-card .small-text {
   color: #5F5F5F;
   font-size: 13px;
   font-style: italic;
+  font-weight: 500;
 }
 
 /* Contact Section Layout */
@@ -120,7 +122,8 @@
   border-radius: 6px;
   /* font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; */
   font-size: 14px;
-  transition: all 0.3s ease; /* Thêm hiệu ứng chuyển tiếp */
+  transition: all 0.3s ease;
+  /* Thêm hiệu ứng chuyển tiếp */
 }
 
 .form-group input:focus,
@@ -312,6 +315,7 @@
   color: #5F5F5F;
   margin: 0;
   line-height: 1.7;
+  font-weight: 500;
   font-size: 13px;
 }
 
