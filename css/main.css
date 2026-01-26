@@ -44,9 +44,8 @@ techtoys-header {
   /* (https://fpl.udemy.com/course/in-depth-html-css-course-build-responsive-websites/learn/lecture/13720618#overview) */
   position: sticky;
   /* Giữ header cố định ở đầu trang khi cuộn xuống */
-  top: 0;
-  /* Dính vào vị trí trên cùng (0px từ đỉnh màn hình) */
-  /* z-index: 999; */ /* Độ ưu tiên hiển thị cao để header luôn nằm trên các phần tử khác */
+  top: 0;   /* Dính vào vị trí trên cùng (0px từ đỉnh màn hình) */
+  z-index: 999; /* Độ ưu tiên hiển thị cao để header luôn nằm trên các phần tử khác */
   /* 2 dòng dưới cho hiệu ứng blur và xuyên thấu nhẹ */
   background-color: rgba(255, 255, 255, 0.7);
   -webkit-backdrop-filter: blur(12px) saturate(140%);
