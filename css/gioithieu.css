@@ -81,6 +81,7 @@
   font-weight: 400;
   font-size: 14px;
   margin-bottom: 12px;
+  /* Tạo đường viền xanh dưới tiêu đề (dòng xanh dưới "Về Chúng Tôi", "Sứ Mệnh"...) */
   border-bottom: 3px solid #0070d1;
   padding-bottom: 8px;
   font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
