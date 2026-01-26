@@ -46,13 +46,14 @@ techtoys-header {
   /* Giữ header cố định ở đầu trang khi cuộn xuống */
   top: 0;
   /* Dính vào vị trí trên cùng (0px từ đỉnh màn hình) */
-  z-index: 999;
-  /* Độ ưu tiên hiển thị cao để header luôn nằm trên các phần tử khác */
-  background-color: #fff;
-  /* Màu nền trắng để nội dung bên dưới không lộ qua header khi cuộn */
-  width: 100%;
+  /* z-index: 999; */ /* Độ ưu tiên hiển thị cao để header luôn nằm trên các phần tử khác */
+  /* 2 dòng dưới cho hiệu ứng blur và xuyên thấu nhẹ */
+  background-color: rgba(255, 255, 255, 0.7);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  /* backdrop-filter: blur(12px) saturate(140%); */
+  /* width: 100%; */
   /* Chiếm toàn bộ chiều rộng màn hình */
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
   /* Bóng đổ nhẹ bên dưới header tạo hiệu ứng nổi và phân tách với nội dung */
 }
 
@@ -164,7 +165,7 @@ techtoys-footer {
 
 /* ------- HEADER ------- */
 .header {
-  background-color: #fff;
+  background-color: rgba(255, 255, 255, 0.7);
   position: relative;
   /* Cần để đặt vị trí của các thành phần con một cách tuyệt đối */
 }
@@ -194,7 +195,7 @@ techtoys-footer {
 .menu {
   min-height: 40px;
   /* Thay vì height cố định, dùng min-height để menu có thể mở rộng khi search box xuống dòng */
-  border: 1px solid;
+  border: 1px solid #003791;
   background-color: #003791;
   /* display: flex; là cách sắp xếp các phần tử con bên trong container theo hàng hoặc cột.
      Dễ dàng căn chỉnh theo chiều ngang (justify-content) và chiều dọc (align-items).
@@ -227,7 +228,7 @@ techtoys-footer {
 }
 
 .menu ul li:hover {
-  background-color: #0070d1;
+  background-color: #002288;
 }
 
 .menu ul li a {
