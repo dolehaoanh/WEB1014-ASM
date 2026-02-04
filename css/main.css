@@ -320,8 +320,15 @@ techtoys-footer {
   height: auto;
   object-fit: contain;
   display: inline-block;
+  margin-bottom: 10px;
 }
 
+.discount-price {
+  color: crimson;
+  font-size: 12px;
+  font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
+  text-decoration: line-through;
+}
 .product-price {
   font-weight: 400;
   color: #0070d1;
