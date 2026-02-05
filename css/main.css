@@ -329,13 +329,19 @@ techtoys-footer {
     flex: 1;
     min-width: 0;
     gap: 0;
+    padding: 0 6px;
+  }
+
+  .menu ul li:last-child {
+    margin-right: 0;
   }
 
   .search-container {
     flex-basis: 100%;
     width: 100%;
-    padding: 5px 10px;
+    padding: 6px 10px 8px;
     justify-content: center;
+    order: 2;
   }
 
   .form-search {
