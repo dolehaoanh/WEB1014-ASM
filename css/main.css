@@ -476,13 +476,14 @@ techtoys-footer {
 /* ------- DANH MỤC ------- */
 .category {
   font-weight: 400;
-  text-align: center;
+  text-align: left;
   font-size: 16px;
-  padding: 10px 0;
-  background-color: #0070d1;
-  color: #eee;
+  padding: 10px 15px;
+  background: linear-gradient(to right, #003791, transparent);
+  color: #fff;
   margin-top: 0;
   font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
+  width: 100%;
 }
 
 /* ------- SẢN PHẨM ------- */

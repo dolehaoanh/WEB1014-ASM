@@ -277,15 +277,14 @@
 /* Phần tiêu đề (Section Title) */
 .section-title {
   font-weight: 400;
-  text-align: center;
+  text-align: left;
   font-size: 16px;
-  /* padding: 8px 0; */
-  /* margin-bottom: 20px; */
-  /* background-color: #0070d1; */
-  color: #0070d1;
-  /* margin: 12px 0 10px 0; */
-  border-radius: 4px;
+  padding: 10px 15px;
+  background: linear-gradient(to right, #003791, transparent);
+  color: #fff;
+  margin: 20px 0 15px 0;
   font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
+  width: 100%;
 }
 
 /* Phần FAQ */
