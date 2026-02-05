@@ -312,7 +312,7 @@ techtoys-footer {
 /* ------- ĐIỀU CHỈNH KÍCH THƯỚC CHỮ CHO ĐIỆN THOẠI ------- */
 @media screen and (max-width: 480px) {
 
-  body {
+  body {   
     font-size: 14px;
   }
 
@@ -337,16 +337,7 @@ techtoys-footer {
   }
 
   .search-container {
-    flex-basis: 100%;
-    width: 100%;
-    padding: 6px 10px 8px;
-    justify-content: center;
-    order: 2;
-  }
-
-  .form-search {
-    flex: 1;
-    max-width: 200px;
+    display: none;
   }
 
   .category {
