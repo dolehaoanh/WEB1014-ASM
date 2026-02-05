@@ -44,12 +44,14 @@ techtoys-header {
   /* (https://fpl.udemy.com/course/in-depth-html-css-course-build-responsive-websites/learn/lecture/13720618#overview) */
   position: sticky;
   /* Giữ header cố định ở đầu trang khi cuộn xuống */
-  top: 0;   /* Dính vào vị trí trên cùng (0px từ đỉnh màn hình) */
-  z-index: 999; /* Độ ưu tiên hiển thị cao để header luôn nằm trên các phần tử khác */
+  top: 0;
+  /* Dính vào vị trí trên cùng (0px từ đỉnh màn hình) */
+  z-index: 999;
+  /* Độ ưu tiên hiển thị cao để header luôn nằm trên các phần tử khác */
   /* 2 dòng dưới cho hiệu ứng blur và xuyên thấu nhẹ */
-  background-color: rgba(255, 255, 255, 0.95);
+  background-color: rgba(255, 255, 255, 0.85);
   -webkit-backdrop-filter: blur(12px) saturate(140%);
-  /* backdrop-filter: blur(12px) saturate(140%); */
+  backdrop-filter: blur(12px) saturate(140%);
   /* width: 100%; */
   /* Chiếm toàn bộ chiều rộng màn hình */
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
@@ -164,7 +166,7 @@ techtoys-footer {
 
 /* ------- HEADER ------- */
 .header {
-  background-color: rgba(255, 255, 255, 0.7);
+  background-color: transparent;
   position: relative;
   /* Cần để đặt vị trí của các thành phần con một cách tuyệt đối */
 }
@@ -194,8 +196,8 @@ techtoys-footer {
 .menu {
   min-height: 40px;
   /* Thay vì height cố định, dùng min-height để menu có thể mở rộng khi search box xuống dòng */
-  border: 1px solid #003791;
-  background-color: #003791;
+  border: 1px solid rgba(0, 55, 145, 0.9);
+  background-color: rgba(0, 55, 145, 0.9);
   /* display: flex; là cách sắp xếp các phần tử con bên trong container theo hàng hoặc cột.
      Dễ dàng căn chỉnh theo chiều ngang (justify-content) và chiều dọc (align-items).
      Rất hữu ích để tạo bố cục linh hoạt mà không cần dùng float hay line-height. */
@@ -329,6 +331,7 @@ techtoys-footer {
   font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
   text-decoration: line-through;
 }
+
 .product-price {
   font-weight: 400;
   color: #0070d1;
