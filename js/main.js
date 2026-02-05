@@ -86,7 +86,7 @@ class TechToysHeader extends HTMLElement {
 
         // Thêm style trực tiếp (inline styles) để đảm bảo hiệu ứng hiện ra ngay lập tức (dự phòng trường hợp CSS chưa nhận)
         link.style.fontWeight = "bold";
-        link.style.color = "#007bff";
+        link.style.color = "#fff";
       }
     });
   }
