@@ -307,6 +307,10 @@ techtoys-footer {
   .header-right {
     gap: 12px;
   }
+  /* Copy lên đây (từ phần max-width: 480px) xem có fix được box search hiển thị đè lên các thành phần khác trên điện thoại không */
+  .search-container {
+    display: none;
+  }
 }
 
 /* ------- ĐIỀU CHỈNH KÍCH THƯỚC CHỮ CHO ĐIỆN THOẠI ------- */
