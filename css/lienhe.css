@@ -160,13 +160,13 @@
 }
 
 .btn-primary {
-  background-color: #0070d1;
+  background-color: #003791;
   color: #FFFFFF;
   flex: 1;
 }
 
 .btn-primary:hover {
-  background-color: #003791;
+  background-color: #0070d1;
   box-shadow: 0 4px 12px rgba(0, 112, 209, 0.2);
 }
 

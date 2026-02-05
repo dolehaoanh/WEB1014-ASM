@@ -317,22 +317,30 @@ techtoys-footer {
   }
 
   .menu ul li a {
-    font-size: 10px;
-    padding: 0 6px;
+    font-size: 9px;
+    padding: 0 3px;
   }
 
   .menu ul li {
-    padding: 0 4px;
+    padding: 0 2px;
   }
 
   .menu ul {
     flex: 1;
     min-width: 0;
+    gap: 0;
   }
 
   .search-container {
-    flex-shrink: 1;
-    padding: 5px 10px 5px 10px;
+    flex-basis: 100%;
+    width: 100%;
+    padding: 5px 10px;
+    justify-content: center;
+  }
+
+  .form-search {
+    flex: 1;
+    max-width: 200px;
   }
 
   .category {
