@@ -308,7 +308,7 @@ techtoys-footer {
     gap: 12px;
   }
 
-  /* Display search container below menu on tablets */
+  /* Hiển thị form tìm kiếm dưới menu trên tablet */
   .search-container {
     width: 100%;
     margin-left: 0;
@@ -356,7 +356,7 @@ techtoys-footer {
     margin-right: 0;
   }
 
-  /* Display search container below menu on phones */
+  /* Hiển thị form tìm kiếm dưới menu trên điện thoại */
   .search-container {
     width: 100%;
     margin-left: 0;
