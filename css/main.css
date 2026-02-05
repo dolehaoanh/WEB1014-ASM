@@ -215,15 +215,52 @@ techtoys-footer {
   /* Đổi sprite của chuột khi hover vào nút */
 }
 
-.img-social-media {
-  width: 96px;
-  /* Cần cả 4 dòng dưới đây để căn phải logo và vào giữa theo chiều dọc của header */
-  right: 25px;
-  /* Trùng padding của logo */
+.header-right {
   position: absolute;
+  right: 25px;
   top: 50%;
   transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-item {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #1F1F1F;
+  gap: 8px;
+  transition: color 0.2s;
   cursor: pointer;
+}
+
+.header-item:hover {
+  color: #0070d1;
+}
+
+.header-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.header-text-col {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.text-top {
+  font-size: 11px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+}
+
+.text-bottom {
+  font-size: 13px;
+  font-weight: bold;
+  font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
 }
 
 /* ------- MENU ĐIỀU HƯỚNG ------- */
