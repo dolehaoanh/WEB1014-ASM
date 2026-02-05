@@ -136,7 +136,7 @@ class TechToysFooter extends HTMLElement {
         <div class="footer-bottom">
             <p>
                 Instructor: Ms. Lê Thị Hằng (hanglt73) at FPT Polytechnic Hanoi<br />
-                Design by Tuấn Đỗ Haò Anh (Lê Quốc Tuấn) <br>
+                Design by Hào Anh (Lê Quốc Tuấn) <br>
                 PH63193 - WEB1014 - GA21101 - SP26
             </p>
         </div>
