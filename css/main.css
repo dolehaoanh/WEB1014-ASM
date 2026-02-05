@@ -239,10 +239,16 @@ techtoys-footer {
   color: #0070d1;
 }
 
+.header-item:hover .header-icon {
+  box-shadow: 0 0 5px #0070d1;
+}
+
 .header-icon {
   width: 24px;
   height: 24px;
   object-fit: contain;
+  border-radius: 50%;
+  padding: 2px;
 }
 
 .header-text-col {
