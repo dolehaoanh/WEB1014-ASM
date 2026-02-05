@@ -303,13 +303,29 @@ techtoys-footer {
     display: none;
   }
 
-  /* Giảm khoảng cách giữa các mục còn lại trên mobile */
+  /* Giảm khoảng cách giữa các mục còn lại trên tablet */
   .header-right {
     gap: 12px;
   }
-  /* Copy lên đây (từ phần max-width: 480px) xem có fix được box search hiển thị đè lên các thành phần khác trên điện thoại không */
+
+  /* Display search container below menu on tablets */
   .search-container {
-    display: none;
+    width: 100%;
+    margin-left: 0;
+    flex-basis: 100%;
+    padding: 8px 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .form-search {
+    max-width: none;
+    flex: 1;
+    font-size: 12px;
+  }
+
+  .btn-search {
+    padding: 5px 8px;
+    font-size: 12px;
   }
 }
 
@@ -340,8 +356,24 @@ techtoys-footer {
     margin-right: 0;
   }
 
+  /* Display search container below menu on phones */
   .search-container {
-    display: none;
+    width: 100%;
+    margin-left: 0;
+    flex-basis: 100%;
+    padding: 8px 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .form-search {
+    max-width: none;
+    flex: 1;
+    font-size: 11px;
+  }
+
+  .btn-search {
+    padding: 4px 6px;
+    font-size: 10px;
   }
 
   .category {
