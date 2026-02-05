@@ -158,10 +158,44 @@ techtoys-footer {
 
 /* ------- CONTAINER CHÍNH ------- */
 .container {
-  max-width: 900px;
+  width: 100%;
   margin: 0 auto;
   /* Canh giữa trang, 0 là trên dưới, auto là trái phải */
   background-color: #fff;
+}
+
+@media screen and (min-width: 992px) {
+  .container {
+    width: 80%;
+  }
+
+  body {
+    font-size: 18px;
+  }
+
+  /* Increase font sizes for readability on PC */
+  .menu ul li a,
+  .product-name,
+  .discount-price,
+  .product-price,
+  .order-button a {
+    font-size: 15px;
+  }
+
+  .title,
+  .intro,
+  .content-items {
+    font-size: 18px;
+  }
+
+  .category {
+    font-size: 20px;
+  }
+
+  .forms,
+  .address {
+    font-size: 14px;
+  }
 }
 
 /* ------- HEADER ------- */
