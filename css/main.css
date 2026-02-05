@@ -325,6 +325,16 @@ techtoys-footer {
     padding: 0 4px;
   }
 
+  .menu ul {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .search-container {
+    flex-shrink: 1;
+    padding: 5px 10px 5px 10px;
+  }
+
   .category {
     font-size: 13px;
   }
