@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const paginationContainer = document.querySelector(".pagination");
 
   // Số tin tức hiển thị trên mỗi trang
-  const ITEMS_PER_PAGE = 3;
+  const ITEMS_PER_PAGE = 5;
   
   // Biến lưu trữ danh mục hiện tại (mặc định là hiển thị tất cả)
   let currentCategory = "all";
