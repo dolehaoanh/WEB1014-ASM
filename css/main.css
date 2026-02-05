@@ -313,13 +313,14 @@ techtoys-footer {
     width: 100%;
     margin-left: 0;
     flex-basis: 100%;
-    padding: 8px 10px;
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 6px 10px 10px;
+    justify-content: flex-end;
+    gap: 6px;
   }
 
   .form-search {
-    max-width: none;
-    flex: 1;
+    max-width: 260px;
+    flex: 0 1 260px;
     font-size: 12px;
   }
 
@@ -361,13 +362,14 @@ techtoys-footer {
     width: 100%;
     margin-left: 0;
     flex-basis: 100%;
-    padding: 8px 10px;
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 6px 10px 10px;
+    justify-content: flex-end;
+    gap: 6px;
   }
 
   .form-search {
-    max-width: none;
-    flex: 1;
+    max-width: 260px;
+    flex: 0 1 260px;
     font-size: 11px;
   }
 
@@ -699,12 +701,15 @@ techtoys-footer {
   align-items: center; /* Căn giữa dọc cho search box và Search button */
   padding: 5px 25px 5px 15px; /* Khoảng cách đồng đều: trên phải dưới trái */
   min-height: 30px; /* Đảm bảo chiều cao tối thiểu đồng đều */
-  flex-shrink: 0; /* Không cho phép search container bị co lại */
+  flex-shrink: 1; /* Cho phép co lại khi không đủ chỗ */
 }
 
 .form-search {
   margin-right: 5px;
   /* Tạo khoảng cách nhỏ giữa ô input và nút tìm kiếm */
+  max-width: 260px;
+  flex: 0 1 260px;
+  width: 100%;
 }
 
 .btn-search {
