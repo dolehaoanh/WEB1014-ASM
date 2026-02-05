@@ -69,7 +69,6 @@
   border-radius: 8px;
   padding: 24px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  transition: all 0.3s ease;
 }
 
 .info-card:hover {
@@ -108,7 +107,6 @@
   border-radius: 8px;
   padding: 24px;
   text-align: center;
-  transition: all 0.3s ease;
 }
 
 .feature-item:hover {
@@ -163,38 +161,4 @@
   height: 100%;
   border: none;
   border-radius: 8px;
-}
-
-@media (max-width: 768px) {
-  .about-hero h1 {
-    font-size: 32px;
-  }
-
-  .info-container {
-    grid-template-columns: 1fr;
-  }
-
-  .features-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 480px) {
-  .about-hero {
-    padding: 24px 12px;
-    margin-bottom: 24px;
-  }
-
-  .about-hero h1 {
-    font-size: 24px;
-  }
-
-  .features-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .info-card,
-  .feature-item {
-    padding: 16px;
-  }
 }

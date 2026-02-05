@@ -73,7 +73,8 @@
 
 .hot-news-content .intro {
     margin: 0;
-    font-size: 14px; /* match với .intro ở mức global */
+    font-size: 14px;
+    /* match với .intro ở mức global */
     line-height: 25px;
 }
 
@@ -130,25 +131,6 @@
     border-color: #0070D1;
 }
 
-/* "Responsive" (thiết lập cho màn hình nhỏ) */
-@media (max-width: 600px) {
-    .news {
-        flex-direction: column;
-    }
-    
-    .img-news {
-        width: 100%;
-        min-width: 100%;
-        height: 180px;
-        margin: 0 0 10px 0;
-    }
-    
-    .hot-news-img {
-        height: 200px;
-    }
-    
-    .news-categories {
-        justify-content: center;
-    }
+.hidden {
+    display: none !important;
 }
-.hidden { display: none !important; }
