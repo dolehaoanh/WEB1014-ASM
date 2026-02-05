@@ -29,12 +29,10 @@ body {
   /* Lặp lại ảnh theo cả chiều ngang và dọc */
   background-attachment: fixed;
   /* Giữ nền cố định khi cuộn trang */
-  -webkit-font-smoothing: antialiased;
-  /* Giúp chữ hiển thị sắc nét hơn trên màn hình Mac/iOS */
-  -moz-osx-font-smoothing: grayscale;
-  /* Font smoothing cho Firefox trên macOS */
-  text-rendering: optimizeLegibility;
-  /* Cải thiện rendering chữ trên Windows */
+
+  -webkit-font-smoothing: antialiased; /* Giúp chữ hiển thị sắc nét hơn trên màn hình Mac/iOS */
+  -moz-osx-font-smoothing: grayscale; /* Font smoothing cho Firefox trên macOS */
+  text-rendering: optimizeLegibility; /* Cải thiện rendering chữ trên Windows */
 }
 
 techtoys-header,
@@ -328,6 +326,7 @@ techtoys-footer {
   text-align: left;
   font-size: 16px;
   padding: 10px 15px;
+  /* Hiệu ứng gradient cho 'category' */
   background: linear-gradient(to right, #003791, transparent);
   color: #fff;
   margin-top: 0;
