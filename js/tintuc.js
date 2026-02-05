@@ -1,17 +1,26 @@
+// Chờ trang load xong rồi chạy
 document.addEventListener("DOMContentLoaded", function () {
+  // Lấy tất cả các phần tử (tin tức, nút lọc và container phân trang)
   const newsItems = Array.from(document.querySelectorAll(".news"));
   const filterButtons = document.querySelectorAll(".news-cat");
   const paginationContainer = document.querySelector(".pagination");
 
+  // Số tin tức hiển thị trên mỗi trang
   const ITEMS_PER_PAGE = 3;
+  
+  // Biến lưu trữ danh mục hiện tại (mặc định là hiển thị tất cả)
   let currentCategory = "all";
   let currentPage = 1;
+
+  // Danh sách tin đã được lọc theo danh mục
   let filteredItems = newsItems;
 
+  // Hàm lọc tin tức theo danh mục
   function filterNews(category) {
     currentCategory = category;
-    currentPage = 1; // Reset to page 1
+    currentPage = 1; // Reset về trang đầu tiên
 
+    // Nếu là "all" thì hiển thị tất cả, nếu không thì lọc theo danh mục
     if (category === "all") {
       filteredItems = newsItems;
     } else {
@@ -20,7 +29,7 @@ document.addEventListener("DOMContentLoaded", function () {
       );
     }
 
-    // Update active button state
+    // Cập nhật trạng thái active của các nút lọc
     filterButtons.forEach((btn) => {
       if (btn.getAttribute("data-category") === category) {
         btn.classList.add("active");
@@ -29,30 +38,34 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
 
+    // Cập nhật phân trang và hiển thị trang hiện tại
     renderPagination();
     renderPage(currentPage);
   }
 
+  // Hàm hiển thị tin tức của một trang cụ thể
   function renderPage(page) {
-    // Hide all items first
+    // Ẩn tất cả tin tức trước đó
     newsItems.forEach((item) => item.classList.add("hidden"));
 
-    // Calculate start and end index
+    // Tính toán vị trí bắt đầu và kết thúc của tin tức cần hiển thị
     const startIndex = (page - 1) * ITEMS_PER_PAGE;
     const endIndex = startIndex + ITEMS_PER_PAGE;
 
-    // Show items for current page
+    // Lấy tin tức của trang hiện tại và hiển thị
     const itemsToShow = filteredItems.slice(startIndex, endIndex);
     itemsToShow.forEach((item) => item.classList.remove("hidden"));
   }
 
+  // Hàm tạo các nút phân trang (<<, 1, 2, 3, >>)
   function renderPagination() {
-    paginationContainer.innerHTML = "";
+    paginationContainer.innerHTML = ""; // Xóa phân trang cũ
     const totalPages = Math.ceil(filteredItems.length / ITEMS_PER_PAGE);
 
-    if (totalPages <= 1) return; // Hide pagination if only 1 page
+    // Nếu chỉ có 1 trang hoặc ít hơn thì không cần phân trang
+    if (totalPages <= 1) return;
 
-    // Prev Button
+    // Tạo nút "Trước" (<<)
     const prevBtn = document.createElement("a");
     prevBtn.href = "#";
     prevBtn.textContent = "«";
@@ -66,12 +79,12 @@ document.addEventListener("DOMContentLoaded", function () {
     };
     paginationContainer.appendChild(prevBtn);
 
-    // Page Numbers
+    // Tạo nút số trang (1, 2, 3, ...)
     for (let i = 1; i <= totalPages; i++) {
       const pageLink = document.createElement("a");
       pageLink.href = "#";
       pageLink.textContent = i;
-      if (i === currentPage) pageLink.classList.add("active");
+      if (i === currentPage) pageLink.classList.add("active"); // Đánh dấu trang hiện tại
 
       pageLink.onclick = (e) => {
         e.preventDefault();
@@ -82,7 +95,7 @@ document.addEventListener("DOMContentLoaded", function () {
       paginationContainer.appendChild(pageLink);
     }
 
-    // Next Button
+    // Tạo nút "Tiếp" (>>)
     const nextBtn = document.createElement("a");
     nextBtn.href = "#";
     nextBtn.textContent = "»";
@@ -97,7 +110,7 @@ document.addEventListener("DOMContentLoaded", function () {
     paginationContainer.appendChild(nextBtn);
   }
 
-  // Init Events
+  // Gắn sự kiện click cho mỗi nút lọc danh mục
   filterButtons.forEach((btn) => {
     btn.addEventListener("click", (e) => {
       e.preventDefault();
@@ -106,6 +119,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  // Initial render
+  // Khởi động: hiển thị tất cả tin tức khi trang vừa load xong
   filterNews("all");
 });

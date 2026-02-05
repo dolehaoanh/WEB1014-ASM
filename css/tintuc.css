@@ -77,7 +77,7 @@
 
 .hot-news-content .intro {
     margin: 0;
-    font-size: 14px; /* match global .intro */
+    font-size: 14px; /* match với .intro ở mức global */
     line-height: 25px;
 }
 

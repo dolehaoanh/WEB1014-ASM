@@ -77,7 +77,7 @@
   font-weight: 500;
 }
 
-/* Contact Section Layout */
+/* Layout phần Contact Section */
 .lienhe-section {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -85,7 +85,7 @@
   /* margin-bottom: 30px; */
 }
 
-/* Form Container */
+/* Container phần Form */
 .form-container {
   background: #FFFFFF;
   border-radius: 8px;
@@ -123,8 +123,7 @@
   border-radius: 6px;
   /* font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; */
   font-size: 14px;
-  transition: all 0.3s ease;
-  /* Thêm hiệu ứng chuyển tiếp */
+  transition: all 0.3s ease;  /* Thêm hiệu ứng chuyển tiếp */
 }
 
 .form-group input:focus,
@@ -182,7 +181,7 @@
   background-color: #eee;
 }
 
-/* Map Container */
+/* Phần style của Map Container */
 .map-container {
   background: #FFFFFF;
   border-radius: 8px;
@@ -275,7 +274,7 @@
   font-size: 14px;
 }
 
-/* Section Title */
+/* Phần tiêu đề (Section Title) */
 .section-title {
   font-weight: 400;
   text-align: center;
@@ -289,7 +288,7 @@
   font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
 }
 
-/* FAQ Section */
+/* Phần FAQ */
 .faq-section {
   background: #FFFFFF;
   border-radius: 8px;
@@ -340,7 +339,7 @@
   margin: 30px 0 0 0;
 }
 
-/* Responsive Design */
+/* Thiết kế "Responsive" cho các thiết bị có chiều ngang hẹp / khác với PC, laptop... */
 @media (max-width: 1024px) {
   .lienhe-section {
     grid-template-columns: 1fr;

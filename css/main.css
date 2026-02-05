@@ -273,7 +273,7 @@ techtoys-footer {
   font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
 }
 
-/* ------- GOLDMAN FONT RENDERING FIX FOR WINDOWS ------- */
+/* ------- GOLDMAN FONT RENDERING FIX CHO WINDOWS (ĐỠ BỊ NHÒE, XẤU) ------- */
 .footer-column h4,
 .menu ul li a,
 .product-name a,
@@ -283,89 +283,80 @@ techtoys-footer {
 .product-price,
 .discount-price,
 .btn-search {
-  -webkit-font-smoothing: subpixel-antialiased;
-  /* Better rendering on Windows while maintaining macOS quality */
-  text-rendering: optimizeLegibility;
-  /* Optimize font rendering across browsers */
+  -webkit-font-smoothing: subpixel-antialiased;   /* Để Render tốt hơn trên windows với kết quả tốt hơn */
+
+  text-rendering: optimizeLegibility;   /* Tối ưu font rendering giữa các loại trình duyệt */
+
 }
 
-/* ------- RESPONSIVE HEADER AND FONTS FOR MOBILE ------- */
+/* ------- RESPONSIVE HEADER VÀ FONTS CHO MOBILE ------- */
 @media screen and (max-width: 768px) {
-  /* Hide notification bell, region selector, order info on mobile */
+  /* Ẩn một số thành phần trên mobile */
   .header-item:nth-child(1),
   .header-item:nth-child(2),
   .header-item:nth-child(4) {
     display: none;
   }
 
-  /* Hide text in user account item, keep only the icon */
+  /* Ẩn text trong mục tài khoản người dùng, chỉ giữ lại icon */
   .header-item:nth-child(3) .header-text-col {
     display: none;
   }
 
-  /* Reduce gap between remaining items on mobile */
+  /* Giảm khoảng cách giữa các mục còn lại trên mobile */
   .header-right {
     gap: 12px;
   }
 }
 
-/* ------- FONT SIZE ADJUSTMENTS FOR PHONES ------- */
+/* ------- ĐIỀU CHỈNH KÍCH THƯỚC CHỮ CHO ĐIỆN THOẠI ------- */
 @media screen and (max-width: 480px) {
-  /* Reduce body font size for better mobile viewing */
+
   body {
     font-size: 14px;
   }
 
-  /* Reduce menu link font size */
   .menu ul li a {
     font-size: 10px;
     padding: 0 6px;
   }
 
-  /* Reduce menu item padding */
   .menu ul li {
     padding: 0 4px;
   }
 
-  /* Reduce category font size */
   .category {
     font-size: 13px;
   }
 
-  /* Reduce product grid to 2 columns on phones */
+  /* Giảm số cột của lưới sản phẩm xuống còn 2 trên điện thoại -!!! CHƯA HOẠT ĐỘNG !!! */
   .product {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  /* Reduce product name font size */
   .product-name {
     font-size: 10px;
     min-height: 40px;
   }
 
-  /* Reduce product price font sizes */
   .product-price,
   .discount-price {
     font-size: 10px;
   }
 
-  /* Reduce order button font size */
   .order-button a {
     font-size: 10px;
   }
 
-  /* Reduce title font size */
   .title {
     font-size: 12px;
   }
 
-  /* Reduce intro/article text font size */
   .intro {
     font-size: 12px;
     line-height: 20px;
   }
 
-  /* Reduce form labels font size */
   .forms {
     font-size: 10px;
     width: 100%;
@@ -378,18 +369,19 @@ techtoys-footer {
     max-width: 100%;
   }
 
-  /* Reduce form input height for phones */
   .forms input {
     height: 28px;
   }
 
-  /* Reduce address font size */
+  .address {
+    font-size: 10px;
+    margin: 25px 10px;
+  }
   .address {
     font-size: 10px;
     margin: 25px 10px;
   }
 
-  /* Reduce footer font sizes */
   .footer-brand p,
   .footer-column a,
   .footer-bottom {
@@ -400,13 +392,11 @@ techtoys-footer {
     font-size: 12px;
   }
 
-  /* Reduce search container font size */
   .form-search,
   .btn-search {
     font-size: 11px;
   }
 
-  /* Reduce header text sizes for mobile */
   .text-top {
     font-size: 9px;
   }
@@ -415,13 +405,11 @@ techtoys-footer {
     font-size: 11px;
   }
 
-  /* Adjust header logo size */
   .img-logo {
     width: 180px;
     padding: 15px 10px;
   }
 
-  /* Reduce header padding */
   .header-right {
     right: 10px;
   }
@@ -447,20 +435,16 @@ techtoys-footer {
   padding: 0;
   /* Xóa khoảng trong mặc định khoảng 40px bên trái của <ul> */
   display: flex;
-  justify-content: flex-start;
-  /* Căn trái toàn bộ menu */
+  justify-content: flex-start; /* Căn trái toàn bộ menu */
 }
 
 .menu ul li {
   list-style: none;
   padding: 0 10px;
-  white-space: nowrap;
-  /* Ngăn chữ bị xuống dòng khi màn hình nhỏ */
-  height: 40px;
-  /* Chiều cao cố định bằng với menu */
+  white-space: nowrap; /* Ngăn chữ bị xuống dòng khi màn hình nhỏ */
+  height: 40px; /* Chiều cao cố định bằng với menu */
   display: flex;
-  align-items: center;
-  /* Dùng flexbox để căn giữa chữ theo chiều dọc */
+  align-items: center; /* Dùng flexbox để căn giữa theo chiều dọc */
 }
 
 .menu ul li:hover {
@@ -478,8 +462,7 @@ techtoys-footer {
 .menu ul li a:hover {
   color: #fff;
   text-decoration: underline;
-  cursor: pointer;
-  /* Đổi sprite của chuột khi hover vào nút */
+  cursor: pointer; /* Đổi sprite của chuột khi hover vào nút */
 }
 
 /* ------- BANNER ------- */
@@ -487,8 +470,7 @@ techtoys-footer {
   width: 100%;
   height: auto;
   cursor: pointer;
-  display: block;
-  /* Loại bỏ khoảng trắng mặc định (inline spacing) dưới ảnh */
+  display: block; /* Loại bỏ khoảng trắng mặc định (inline spacing) dưới ảnh */
 }
 
 /* ------- DANH MỤC ------- */
@@ -634,8 +616,7 @@ techtoys-footer {
 }
 
 .intro {
-  text-align: justify;
-  /* Căn đều 2 bên lề văn bản */
+  text-align: justify; /* Căn đều 2 bên lề văn bản */
   line-height: 25px;
   margin: 0 20px 20px;
   padding-bottom: 10px;
@@ -653,28 +634,20 @@ techtoys-footer {
 }
 
 .img-footer {
-  width: 111px;
-  /* Chiều rộng logo mặc định là cố định */
-  max-width: 100%;
-  /* Khi màn hình nhỏ hơn thì logo sẽ có kích thước nhỏ hơn */
+  width: 111px; /* Chiều rộng logo mặc định là cố định */
+  max-width: 100%; /* Khi màn hình nhỏ hơn thì logo sẽ có kích thước nhỏ hơn */
   margin: 10px 0;
 }
 
 /* ------- TÌM KIẾM ------- */
 /* Class cha của cả form-search và btn-search. Đẩy form tìm kiếm sang bên phải menu */
 .search-container {
-  margin-left: auto;
-  /* Đẩy form sang phải khi đủ chỗ trên cùng 1 dòng */
-  display: flex;
-  /* Biến form thành flex container để căn chỉnh input/button */
-  align-items: center;
-  /* Căn giữa dọc cho search box và Search button */
-  padding: 5px 25px 5px 15px;
-  /* Khoảng cách đồng đều: trên phải dưới trái */
-  min-height: 30px;
-  /* Đảm bảo chiều cao tối thiểu đồng đều */
-  flex-shrink: 0;
-  /* Không cho phép search container bị co lại */
+  margin-left: auto; /* Đẩy form sang phải khi đủ chỗ trên cùng 1 dòng */
+  display: flex; /* Biến form thành flex container để căn chỉnh input/button */
+  align-items: center; /* Căn giữa dọc cho search box và Search button */
+  padding: 5px 25px 5px 15px; /* Khoảng cách đồng đều: trên phải dưới trái */
+  min-height: 30px; /* Đảm bảo chiều cao tối thiểu đồng đều */
+  flex-shrink: 0; /* Không cho phép search container bị co lại */
 }
 
 .form-search {

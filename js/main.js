@@ -53,7 +53,7 @@ class TechToysHeader extends HTMLElement {
         </div>
         `;
 
-    // Chạy function để highlight page hiện tại
+    // Chạy function để highlight page hiện tại (xem giải thích ở dưới, chú ý các bước hoạt động được đánh số rõ ràng (từ 1 đến 2, 3...))
     this.highlightActiveLink();
   }
 
