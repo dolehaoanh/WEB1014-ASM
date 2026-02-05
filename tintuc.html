@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TechToys VN - Tin Tức</title>
-      <link rel="icon" type="image/png" href="img/favicon.jpg" />
+    <link rel="icon" type="image/png" href="img/favicon.jpg" />
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/tintuc.css">
     <link rel="stylesheet"
@@ -37,15 +37,15 @@
 
         <!-- List tin -->
         <div class="news-categories">
-            <a href="#" class="news-cat active">Tất cả</a>
-            <a href="#" class="news-cat">Sản phẩm mới</a>
-            <a href="#" class="news-cat">Đánh giá</a>
-            <a href="#" class="news-cat">Khuyến mãi</a>
-            <a href="#" class="news-cat">Esports</a>
+            <a href="#" class="news-cat active" data-category="all">Tất cả</a>
+            <a href="#" class="news-cat" data-category="new">Sản phẩm mới</a>
+            <a href="#" class="news-cat" data-category="review">Đánh giá</a>
+            <a href="#" class="news-cat" data-category="promotion">Khuyến mãi</a>
+            <a href="#" class="news-cat" data-category="esports">Esports</a>
         </div>
 
         <!-- 1 -->
-        <div class="news">
+        <div class="news" data-category="new">
             <a href="#"><img class="img-news" src="img/tintuc1.jpg" alt="PS5 Sales"></a>
             <div class="news-content">
                 <p class="title"><a href="#">Động lực tăng trưởng mạnh mẽ của PlayStation 5 trong năm 2026 - Vượt mốc 80
@@ -62,7 +62,7 @@
         </div>
 
         <!-- 2 -->
-        <div class="news">
+        <div class="news" data-category="esports">
             <a href="#"><img class="img-news" src="img/tintuc2.jpg" alt="PS VR2"></a>
             <div class="news-content">
                 <p class="title"><a href="#">Sony tái khẳng định cam kết với PlayStation VR2 bằng tựa game AAA mới từ
@@ -78,7 +78,7 @@
         </div>
 
         <!-- 3 -->
-        <div class="news">
+        <div class="news" data-category="review">
             <a href="#"><img class="img-news" src="img/tintuc3.jpg" alt="DualSense Edge"></a>
             <div class="news-content">
                 <p class="title"><a href="#">Đánh giá chi tiết DualSense Edge V2 - Phiên bản nâng cấp toàn diện cho game
@@ -94,7 +94,7 @@
         </div>
 
         <!-- 4 -->
-        <div class="news">
+        <div class="news" data-category="review">
             <a href="#"><img class="img-news" src="img/tintuc4.jpg" alt="PS5 Games"></a>
             <div class="news-content">
                 <p class="title"><a href="#">Top 15 tựa game PlayStation 5 được mong đợi nhất năm 2026 - Từ siêu phẩm
@@ -110,7 +110,7 @@
         </div>
 
         <!-- 5 -->
-        <div class="news">
+        <div class="news" data-category="promotion">
             <a href="#"><img class="img-news" src="img/tintuc5.jpg" alt="PlayStation Plus"></a>
             <div class="news-content">
                 <p class="title"><a href="#">PlayStation Plus tháng 2/2026: Danh sách game miễn phí và ưu đãi giảm giá
@@ -126,7 +126,7 @@
         </div>
 
         <!-- 6 -->
-        <div class="news">
+        <div class="news" data-category="review">
             <a href="#"><img class="img-news" src="img/tintuc6.jpg" alt="Gaming Headset"></a>
             <div class="news-content">
                 <p class="title"><a href="#">So sánh chi tiết Pulse Elite vs Pulse Explore - Tai nghe nào phù hợp với
@@ -142,7 +142,7 @@
         </div>
 
         <!-- 7 -->
-        <div class="news">
+        <div class="news" data-category="new">
             <a href="#"><img class="img-news" src="img/tintuc7.jpg" alt="PlayStation Portal"></a>
             <div class="news-content">
                 <p class="title"><a href="#">PlayStation Portal bán chạy ngoài dự kiến - Sony tăng cường sản xuất để đáp
@@ -158,7 +158,7 @@
         </div>
 
         <!-- 8 -->
-        <div class="news">
+        <div class="news" data-category="esports">
             <a href="#"><img class="img-news" src="img/tintuc8.jpg" alt="Esports"></a>
             <div class="news-content">
                 <p class="title"><a href="#">Giải đấu PlayStation League Vietnam 2026 chính thức khởi tranh với tổng
@@ -174,7 +174,7 @@
         </div>
 
         <!-- 9 -->
-        <div class="news">
+        <div class="news" data-category="new">
             <a href="#"><img class="img-news" src="img/tintuc9.jpg" alt="PS5 Slim"></a>
             <div class="news-content">
                 <p class="title"><a href="#">PS5 Slim phiên bản giới hạn kỷ niệm 30 năm PlayStation ra mắt với thiết kế
@@ -190,7 +190,7 @@
         </div>
 
         <!-- 10 -->
-        <div class="news">
+        <div class="news" data-category="review">
             <a href="#"><img class="img-news" src="img/tintuc10.jpg" alt="Gaming Setup"></a>
             <div class="news-content">
                 <p class="title"><a href="#">Hướng dẫn setup góc chơi game PlayStation hoàn hảo với ngân sách dưới 30
@@ -205,7 +205,7 @@
         </div>
 
         <!-- 11 -->
-        <div class="news">
+        <div class="news" data-category="promotion">
             <a href="#"><img class="img-news" src="img/tintuc11.jpg" alt="Game Sale"></a>
             <div class="news-content">
                 <p class="title"><a href="#">Flash Sale PlayStation Store Tết Nguyên Đán 2026 - Giảm giá đến 85% hàng
@@ -220,7 +220,7 @@
         </div>
 
         <!-- 12 -->
-        <div class="news">
+        <div class="news" data-category="new">
             <a href="#"><img class="img-news" src="img/tintuc12.jpg" alt="PS5 Pro"></a>
             <div class="news-content">
                 <p class="title"><a href="#">Tin đồn: PS5 Pro sẽ ra mắt vào cuối 2026 với hiệu năng gấp đôi PS5 tiêu
@@ -251,6 +251,118 @@
 
     <!-- Tải 'web component' cho header và footer -->
     <script src="js/main.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const newsItems = Array.from(document.querySelectorAll('.news'));
+            const filterButtons = document.querySelectorAll('.news-cat');
+            const paginationContainer = document.querySelector('.pagination');
+
+            const ITEMS_PER_PAGE = 3;
+            let currentCategory = 'all';
+            let currentPage = 1;
+            let filteredItems = newsItems;
+
+            function filterNews(category) {
+                currentCategory = category;
+                currentPage = 1; // Reset to page 1
+
+                if (category === 'all') {
+                    filteredItems = newsItems;
+                } else {
+                    filteredItems = newsItems.filter(item => item.getAttribute('data-category') === category);
+                }
+
+                // Update active button state
+                filterButtons.forEach(btn => {
+                    if (btn.getAttribute('data-category') === category) {
+                        btn.classList.add('active');
+                    } else {
+                        btn.classList.remove('active');
+                    }
+                });
+
+                renderPagination();
+                renderPage(currentPage);
+            }
+
+            function renderPage(page) {
+                // Hide all items first
+                newsItems.forEach(item => item.classList.add('hidden'));
+
+                // Calculate start and end index
+                const startIndex = (page - 1) * ITEMS_PER_PAGE;
+                const endIndex = startIndex + ITEMS_PER_PAGE;
+
+                // Show items for current page
+                const itemsToShow = filteredItems.slice(startIndex, endIndex);
+                itemsToShow.forEach(item => item.classList.remove('hidden'));
+            }
+
+            function renderPagination() {
+                paginationContainer.innerHTML = '';
+                const totalPages = Math.ceil(filteredItems.length / ITEMS_PER_PAGE);
+
+                if (totalPages <= 1) return; // Hide pagination if only 1 page
+
+                // Prev Button
+                const prevBtn = document.createElement('a');
+                prevBtn.href = "#";
+                prevBtn.textContent = '«';
+                prevBtn.onclick = (e) => {
+                    e.preventDefault();
+                    if (currentPage > 1) {
+                        currentPage--;
+                        renderPagination();
+                        renderPage(currentPage);
+                    }
+                };
+                paginationContainer.appendChild(prevBtn);
+
+                // Page Numbers
+                for (let i = 1; i <= totalPages; i++) {
+                    const pageLink = document.createElement('a');
+                    pageLink.href = "#";
+                    pageLink.textContent = i;
+                    if (i === currentPage) pageLink.classList.add('active');
+
+                    pageLink.onclick = (e) => {
+                        e.preventDefault();
+                        currentPage = i;
+                        renderPagination();
+                        renderPage(currentPage);
+                    }
+                    paginationContainer.appendChild(pageLink);
+                }
+
+                // Next Button
+                const nextBtn = document.createElement('a');
+                nextBtn.href = "#";
+                nextBtn.textContent = '»';
+                nextBtn.onclick = (e) => {
+                    e.preventDefault();
+                    if (currentPage < totalPages) {
+                        currentPage++;
+                        renderPagination();
+                        renderPage(currentPage);
+                    }
+                };
+                paginationContainer.appendChild(nextBtn);
+            }
+
+            // Init Events
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const category = btn.getAttribute('data-category');
+                    filterNews(category);
+                });
+            });
+
+            // Initial render
+            filterNews('all');
+        });
+    </script>
 </body>
 
 </html>
