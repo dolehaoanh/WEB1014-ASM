@@ -31,6 +31,10 @@ body {
   /* Giữ nền cố định khi cuộn trang */
   -webkit-font-smoothing: antialiased;
   /* Giúp chữ hiển thị sắc nét hơn trên màn hình Mac/iOS */
+  -moz-osx-font-smoothing: grayscale;
+  /* Font smoothing cho Firefox trên macOS */
+  text-rendering: optimizeLegibility;
+  /* Cải thiện rendering chữ trên Windows */
 }
 
 techtoys-header,
@@ -267,6 +271,160 @@ techtoys-footer {
   font-size: 13px;
   font-weight: bold;
   font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ------- GOLDMAN FONT RENDERING FIX FOR WINDOWS ------- */
+.footer-column h4,
+.menu ul li a,
+.product-name a,
+.text-bottom,
+.category,
+.order-button a,
+.product-price,
+.discount-price,
+.btn-search {
+  -webkit-font-smoothing: subpixel-antialiased;
+  /* Better rendering on Windows while maintaining macOS quality */
+  text-rendering: optimizeLegibility;
+  /* Optimize font rendering across browsers */
+}
+
+/* ------- RESPONSIVE HEADER AND FONTS FOR MOBILE ------- */
+@media screen and (max-width: 768px) {
+  /* Hide notification bell, region selector, order info on mobile */
+  .header-item:nth-child(1),
+  .header-item:nth-child(2),
+  .header-item:nth-child(4) {
+    display: none;
+  }
+
+  /* Hide text in user account item, keep only the icon */
+  .header-item:nth-child(3) .header-text-col {
+    display: none;
+  }
+
+  /* Reduce gap between remaining items on mobile */
+  .header-right {
+    gap: 12px;
+  }
+}
+
+/* ------- FONT SIZE ADJUSTMENTS FOR PHONES ------- */
+@media screen and (max-width: 480px) {
+  /* Reduce body font size for better mobile viewing */
+  body {
+    font-size: 14px;
+  }
+
+  /* Reduce menu link font size */
+  .menu ul li a {
+    font-size: 10px;
+    padding: 0 6px;
+  }
+
+  /* Reduce menu item padding */
+  .menu ul li {
+    padding: 0 4px;
+  }
+
+  /* Reduce category font size */
+  .category {
+    font-size: 13px;
+  }
+
+  /* Reduce product grid to 2 columns on phones */
+  .product {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Reduce product name font size */
+  .product-name {
+    font-size: 10px;
+    min-height: 40px;
+  }
+
+  /* Reduce product price font sizes */
+  .product-price,
+  .discount-price {
+    font-size: 10px;
+  }
+
+  /* Reduce order button font size */
+  .order-button a {
+    font-size: 10px;
+  }
+
+  /* Reduce title font size */
+  .title {
+    font-size: 12px;
+  }
+
+  /* Reduce intro/article text font size */
+  .intro {
+    font-size: 12px;
+    line-height: 20px;
+  }
+
+  /* Reduce form labels font size */
+  .forms {
+    font-size: 10px;
+    width: 100%;
+    margin: 15px 10px 10px 10px;
+  }
+
+  .forms input,
+  textarea {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Reduce form input height for phones */
+  .forms input {
+    height: 28px;
+  }
+
+  /* Reduce address font size */
+  .address {
+    font-size: 10px;
+    margin: 25px 10px;
+  }
+
+  /* Reduce footer font sizes */
+  .footer-brand p,
+  .footer-column a,
+  .footer-bottom {
+    font-size: 10px;
+  }
+
+  .footer-column h4 {
+    font-size: 12px;
+  }
+
+  /* Reduce search container font size */
+  .form-search,
+  .btn-search {
+    font-size: 11px;
+  }
+
+  /* Reduce header text sizes for mobile */
+  .text-top {
+    font-size: 9px;
+  }
+
+  .text-bottom {
+    font-size: 11px;
+  }
+
+  /* Adjust header logo size */
+  .img-logo {
+    width: 180px;
+    padding: 15px 10px;
+  }
+
+  /* Reduce header padding */
+  .header-right {
+    right: 10px;
+  }
 }
 
 /* ------- MENU ĐIỀU HƯỚNG ------- */
