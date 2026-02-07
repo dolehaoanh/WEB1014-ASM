@@ -22,17 +22,22 @@ body {
   background-color: #eee;
   /* Màu nền dự phòng nếu ảnh không tải được */
   /* Dùng linear-gradient để tạo lớp phủ màu xám mờ đè lên ảnh (làm dịu) */
+
   background-image:
     linear-gradient(rgba(238, 238, 238, 0.9), rgba(238, 238, 238, 0.9)),
     url("../img/bg-pattern2.jpg");
   background-repeat: repeat;
+
   /* Lặp lại ảnh theo cả chiều ngang và dọc */
   background-attachment: fixed;
   /* Giữ nền cố định khi cuộn trang */
 
-  -webkit-font-smoothing: antialiased; /* Giúp chữ hiển thị sắc nét hơn trên màn hình Mac/iOS */
-  -moz-osx-font-smoothing: grayscale; /* Font smoothing cho Firefox trên macOS */
-  text-rendering: optimizeLegibility; /* Cải thiện rendering chữ trên Windows */
+  -webkit-font-smoothing: antialiased;
+  /* Giúp chữ hiển thị sắc nét hơn trên màn hình Mac/iOS */
+  -moz-osx-font-smoothing: grayscale;
+  /* Font smoothing cho Firefox trên macOS */
+  text-rendering: optimizeLegibility;
+  /* Cải thiện rendering chữ trên Windows */
 }
 
 techtoys-header,
@@ -161,7 +166,7 @@ techtoys-footer {
 /* ------- CONTAINER CHÍNH ------- */
 .container {
   /* Áp dụng "tỉ lệ vàng" (85.4%, 76.4%, 61.8%) */
-  width: 85.4%;
+  width: 100%;
   margin: 0 auto;
   /* Canh giữa trang, 0 là trên dưới, auto là trái phải */
   background-color: #fff;
@@ -313,12 +318,11 @@ techtoys-footer {
 
 /* ------- BANNER ------- */
 .img-banner {
+  cursor: pointer;
+  display: block; /* Loại bỏ khoảng trắng mặc định (inline spacing) dưới ảnh */
   width: 100%;
   height: auto;
-  cursor: pointer;
-  display: block;
-  /* Loại bỏ khoảng trắng mặc định (inline spacing) dưới ảnh */
-}
+  object-fit: cover;}
 
 /* ------- DANH MỤC ------- */
 .category {
@@ -332,14 +336,49 @@ techtoys-footer {
   margin-top: 0;
   font-family: "Goldman", "Helvetica Neue", Arial, sans-serif;
   width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* text-align: center; */
 }
 
 /* ------- SẢN PHẨM ------- */
 .product {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
   grid-gap: 3px;
   padding: 3px 6px;
+  width: 88%;
+  margin: 0 auto;
+}
+
+.text-bottom,
+.text-top,
+.header-text-col {
+  display: none;
+}
+
+.header-item {
+  padding: 0px 0px;
+  margin: 0px 0px;
+}
+
+@media (min-width: 768px) {
+
+  .product {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .text-bottom,
+  .text-top,
+  .header-text-col {
+    display: block;
+  }
+}
+
+@media (min-width: 1024px) {
+  .product {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
 
 .product-items {

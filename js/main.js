@@ -1,9 +1,9 @@
 // Định nghĩa 2 'custom tags' cho header, footer cùng với nội dung của chúng
 // Thêm hiệu ứng 'highlight active link' để page nào đang active thì sẽ highlight lên (trong class TechToysHeader)
 class TechToysHeader extends HTMLElement {
-  connectedCallback() {
-    // Thu them /* html */ vao de Prettier format code html ben trong, nhung hien tai khong thanh cong
-    this.innerHTML = /*html*/ `
+    connectedCallback() {
+        // Thu them /* html */ vao de Prettier format code html ben trong, nhung hien tai khong thanh cong
+        this.innerHTML = /*html*/ `
         <div class="header">
             <a href="index.html">
                 <img src="img/logo-black.png" alt="TechToys VN Logo" class="img-logo" />
@@ -28,8 +28,6 @@ class TechToysHeader extends HTMLElement {
                         <span class="text-top">Trả hàng</span>
                         <span class="text-bottom">Đơn hàng</span>
                     </div>
-                </a>
-                <a class="header-item">
                     <img src="img/cart.svg" alt="Cart" class="header-icon" />
                 </a>
             </div>
@@ -52,49 +50,49 @@ class TechToysHeader extends HTMLElement {
         </div>
         `;
 
-    // Chạy function để highlight page hiện tại (xem giải thích ở dưới, chú ý các bước hoạt động được đánh số rõ ràng (từ 1 đến 2, 3...))
-    this.highlightActiveLink();
-  }
-
-  // Hàm để highlight link của trang hiện tại trong menu:
-  highlightActiveLink() {
-    // 1. Lấy tên file của trang hiện tại (ví dụ: "sanpham.html")
-    // Logic: Lấy toàn bộ đường dẫn URL, cắt ra bằng dấu "/", và lấy phần tử cuối cùng
-    let currentPage = window.location.pathname.split("/").pop();
-
-    // XỬ LÝ LỖI TRANG CHỦ (HOME):
-    // Nếu kết quả trả về là rỗng (khi người dùng vào trang gốc kiểu "lequoctuan.com/"),
-    // thì hệ thống sẽ tự động hiểu đó là file "index.html"
-    if (currentPage === "") {
-      currentPage = "index.html";
+        // Chạy function để highlight page hiện tại (xem giải thích ở dưới, chú ý các bước hoạt động được đánh số rõ ràng (từ 1 đến 2, 3...))
+        this.highlightActiveLink();
     }
 
-    const links = this.querySelectorAll(".menu ul li a");
+    // Hàm để highlight link của trang hiện tại trong menu:
+    highlightActiveLink() {
+        // 1. Lấy tên file của trang hiện tại (ví dụ: "sanpham.html")
+        // Logic: Lấy toàn bộ đường dẫn URL, cắt ra bằng dấu "/", và lấy phần tử cuối cùng
+        let currentPage = window.location.pathname.split("/").pop();
 
-    links.forEach((link) => {
-      const linkHref = link.getAttribute("href");
+        // XỬ LÝ LỖI TRANG CHỦ (HOME):
+        // Nếu kết quả trả về là rỗng (khi người dùng vào trang gốc kiểu "lequoctuan.com/"),
+        // thì hệ thống sẽ tự động hiểu đó là file "index.html"
+        if (currentPage === "") {
+            currentPage = "index.html";
+        }
 
-      // 2. Chuẩn hóa dữ liệu ở cả 2 phía để tránh lỗi "Clean URL" (URL không đuôi)
-      // (Xóa bỏ đuôi ".html" ở cả tên file hiện tại và link trong menu để so sánh chính xác: "sanpham" == "sanpham")
-      const cleanCurrent = currentPage.replace(".html", "");
-      const cleanLink = linkHref.replace(".html", "");
+        const links = this.querySelectorAll(".menu ul li a");
 
-      // 3. So sánh: Nếu trang hiện tại trùng khớp với link trong menu
-      if (cleanCurrent === cleanLink) {
-        // Thêm class "active-page" vào thẻ a (để có thể style thêm trong CSS)
-        link.classList.add("active-page");
+        links.forEach((link) => {
+            const linkHref = link.getAttribute("href");
 
-        // Thêm style trực tiếp (inline styles) để đảm bảo hiệu ứng hiện ra ngay lập tức (dự phòng trường hợp CSS chưa nhận)
-        link.style.fontWeight = "bold";
-        link.style.color = "#fff";
-      }
-    });
-  }
+            // 2. Chuẩn hóa dữ liệu ở cả 2 phía để tránh lỗi "Clean URL" (URL không đuôi)
+            // (Xóa bỏ đuôi ".html" ở cả tên file hiện tại và link trong menu để so sánh chính xác: "sanpham" == "sanpham")
+            const cleanCurrent = currentPage.replace(".html", "");
+            const cleanLink = linkHref.replace(".html", "");
+
+            // 3. So sánh: Nếu trang hiện tại trùng khớp với link trong menu
+            if (cleanCurrent === cleanLink) {
+                // Thêm class "active-page" vào thẻ a (để có thể style thêm trong CSS)
+                link.classList.add("active-page");
+
+                // Thêm style trực tiếp (inline styles) để đảm bảo hiệu ứng hiện ra ngay lập tức (dự phòng trường hợp CSS chưa nhận)
+                link.style.fontWeight = "bold";
+                link.style.color = "#fff";
+            }
+        });
+    }
 }
 
 class TechToysFooter extends HTMLElement {
-  connectedCallback() {
-    this.innerHTML = /* html */ `
+    connectedCallback() {
+        this.innerHTML = /* html */ `
         <div class="footer-container">
             <div class="footer-brand">
                 <a href="index.html" class="footer-logo-link">
@@ -141,7 +139,7 @@ class TechToysFooter extends HTMLElement {
             </p>
         </div>
         `;
-  }
+    }
 }
 
 // để 'REGISTER' 2 tag tự định nghĩa (custom tags) này
