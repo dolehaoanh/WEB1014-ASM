@@ -180,10 +180,10 @@ techtoys-footer {
 }
 
 .img-logo {
-  width: 250px;
+  width: 150px;
   /* Chiều rộng logo mặc định là cố định */
   max-width: 100%;
-  /* Khi màn hình nhỏ hơn 250px thì logo sẽ có kích thước nhỏ hơn */
+  /* Khi màn hình nhỏ hơn thì logo sẽ có kích thước nhỏ hơn */
   padding: 20px 25px;
   cursor: pointer;
   /* Đổi sprite của chuột khi hover vào nút */
@@ -344,6 +344,7 @@ techtoys-footer {
 
 /* ------- SẢN PHẨM ------- */
 .product {
+  grid-template-columns: repeat(1, 1fr);
   display: grid;
   grid-gap: 3px;
   padding: 3px 6px;
@@ -363,7 +364,9 @@ techtoys-footer {
 }
 
 @media (min-width: 768px) {
-
+  .img-logo{
+    width: 200px;
+  }
   .product {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -376,6 +379,9 @@ techtoys-footer {
 }
 
 @media (min-width: 1024px) {
+  .img-logo{
+    width: 250px;
+  }
   .product {
     grid-template-columns: repeat(4, 1fr);
   }
